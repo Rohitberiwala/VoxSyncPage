@@ -304,6 +304,10 @@
                             <span>Inside the App</span>
                             <svg class="w-4 h-4 text-[#0D4C3C]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                         </a>
+                        <button type="button" data-open-demo class="px-5 py-3.5 bg-white border border-[#092634] text-[#092634] hover:bg-[#092634] hover:text-white focus-visible:bg-[#092634] focus-visible:text-white rounded-lg font-semibold transition-all flex items-center gap-2 shadow-sm cursor-pointer">
+                            <svg class="w-4 h-4 text-[#D78B30]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                            <span>Watch Raw Demo</span>
+                        </button>
                     </div>
 
                     <!-- Platform Badges & Direct APK Availability -->
@@ -887,6 +891,32 @@
         </div>
     </footer>
 
+    <!-- Watch Raw Demo Video Modal -->
+    <div id="demo-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-[#092634]/85 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+        <div class="max-w-[500px] w-full bg-[#0B0F17] border border-white/15 rounded-2xl overflow-hidden shadow-2xl flex flex-col">
+            <!-- Modal Header -->
+            <div class="flex items-center justify-between px-5 py-4 border-b border-white/10 bg-[#092634]/50">
+                <div class="flex items-center gap-2">
+                    <span class="status-dot"></span>
+                    <h3 id="demo-modal-title" class="text-xs font-mono font-semibold tracking-wider text-white uppercase">RAW LIVE DEMO • WORKING BETA</h3>
+                </div>
+                <button type="button" id="demo-modal-close" class="text-zinc-400 hover:text-white transition-colors p-1.5 rounded-lg hover:bg-white/10 focus-visible:bg-white/10 cursor-pointer" aria-label="Close demo modal">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <!-- Video Player Body -->
+            <div class="relative bg-black flex items-center justify-center">
+                <video id="demo-video-player" src="./assets/demo.mp4" controls playsinline preload="metadata" class="w-full max-h-[72vh] object-contain bg-[#0B0F17] block">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <!-- Modal Footer Caption -->
+            <div class="px-5 py-3.5 bg-[#092634]/40 border-t border-white/10 text-[11px] text-zinc-300 leading-relaxed">
+                Unedited live test on two real phones — Phone A running GLCalls Beta (Punjabi) calling Phone B on a standard mobile network (English, zero app installed).
+            </div>
+        </div>
+    </div>
+
     <script>
         (function() {
             'use strict';
@@ -903,6 +933,7 @@
                     this.setupMenu();
                     this.setupHeroToggle();
                     this.setupShowcase();
+                    this.setupDemoModal();
                     this.setupCleanup();
                 },
 
@@ -1110,6 +1141,58 @@
 
                     window.addEventListener('beforeunload', () => {
                         if (this.state.showcaseTimer) clearInterval(this.state.showcaseTimer);
+                    });
+                },
+
+                setupDemoModal() {
+                    const modal = document.getElementById('demo-modal');
+                    const closeBtn = document.getElementById('demo-modal-close');
+                    const videoPlayer = document.getElementById('demo-video-player');
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+
+                    if (!modal || !videoPlayer) return;
+
+                    const openModal = () => {
+                        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                            mobileMenu.classList.add('hidden');
+                            if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                        }
+                        modal.classList.remove('hidden');
+                        modal.classList.add('flex');
+                        document.body.style.overflow = 'hidden';
+                        videoPlayer.play().catch(() => {});
+                    };
+
+                    const closeModal = () => {
+                        modal.classList.remove('flex');
+                        modal.classList.add('hidden');
+                        document.body.style.overflow = '';
+                        videoPlayer.pause();
+                        videoPlayer.currentTime = 0;
+                    };
+
+                    document.querySelectorAll('[data-open-demo]').forEach(el => {
+                        el.addEventListener('click', (e) => {
+                            e.preventDefault();
+                            openModal();
+                        });
+                    });
+
+                    if (closeBtn) {
+                        closeBtn.addEventListener('click', closeModal);
+                    }
+
+                    modal.addEventListener('click', (e) => {
+                        if (e.target === modal) {
+                            closeModal();
+                        }
+                    });
+
+                    document.addEventListener('keydown', (e) => {
+                        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                            closeModal();
+                        }
                     });
                 }
             };
