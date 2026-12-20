@@ -1,11 +1,16 @@
-User-agent: *
+User-agent: Googlebot
 Allow: /
 
-# Direct AI & Retrieval Crawlers
-User-agent: GPTBot
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
 Allow: /
 
 User-agent: PerplexityBot
@@ -20,14 +25,15 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-User-agent: CCBot
-Allow: /
-
 User-agent: meta-externalagent
 Allow: /
 
-# Private Routes Protection
+User-agent: *
+Allow: /
 Disallow: /logs
-Disallow: /api/logs
+Disallow: /logs.html
+Disallow: /scripts/
+Disallow: /.claude/
+Disallow: /.agents/
 
-Sitemap: https://www.glcalls.com/sitemap.xml
+Sitemap: https://glcalls.com/sitemap.xml

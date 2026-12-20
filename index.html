@@ -6,36 +6,43 @@
     <meta name="robots" content="index, follow">
 
     <!-- Primary Meta Tags -->
-    <title>GLCalls | Global Live Call Translation Over Real Phone Networks</title>
-    <meta name="title" content="GLCalls | Global Live Call Translation Over Real Phone Networks">
-    <meta name="description" content="GLCalls (Global Live Calls) translates two-way phone calls in real time across 33+ live languages over standard PSTN mobile and landlines. Receiver needs no app. Sub-400ms latency.">
-    <link rel="canonical" href="https://www.glcalls.com/">
+    <title>GLCalls | Real-Time AI Voice Translation Over Live Phone Calls</title>
+    <meta name="title" content="GLCalls | Real-Time AI Voice Translation Over Live Phone Calls">
+    <meta name="description" content="GLCalls translates live two-way phone calls in real time across 33+ languages. Call any mobile or landline worldwide — the recipient needs no app or internet. Launching soon for iOS and Android (Android Beta available).">
+    <link rel="canonical" href="https://glcalls.com/">
 
-    <!-- Open Graph / Facebook -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.glcalls.com/">
-    <meta property="og:title" content="GLCalls | Global Live Call Translation Over Real Phone Networks">
-    <meta property="og:description" content="GLCalls translates two-way phone calls in real time across 33+ live languages over standard PSTN mobile and landlines. Receiver needs no app. Sub-400ms latency.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://glcalls.com/">
+    <meta property="og:title" content="GLCalls | Real-Time AI Voice Translation Over Live Phone Calls">
+    <meta property="og:description" content="Speak your own language on live phone calls and hear the other person translated in real time across 33+ languages. Recipient needs no app or internet. iOS & Android launching soon (Android Beta available).">
     <meta property="og:site_name" content="GLCalls">
 
     <!-- Open Graph Image -->
-    <meta property="og:image" content="https://www.glcalls.com/assets/og-glcalls.png" />
+    <meta property="og:image" content="https://glcalls.com/assets/og-glcalls.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="GLCalls - Global Live Call Translation Over Real Phone Networks">
+    <meta property="og:image:alt" content="GLCalls - Real-Time AI Voice Translation Over Live Phone Calls">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://www.glcalls.com/">
-    <meta name="twitter:title" content="GLCalls | Global Live Call Translation Over Real Phone Networks">
-    <meta name="twitter:description" content="GLCalls translates two-way phone calls in real time across 33+ live languages over standard PSTN mobile and landlines. Receiver needs no app. Sub-400ms latency.">
-    <meta name="twitter:image" content="https://www.glcalls.com/assets/og-glcalls.png" />
+    <meta name="twitter:title" content="GLCalls | Real-Time AI Voice Translation Over Live Phone Calls">
+    <meta name="twitter:description" content="Speak your own language on live phone calls and hear the other person translated in real time across 33+ languages. Recipient needs no app or internet.">
+    <meta name="twitter:image" content="https://glcalls.com/assets/og-glcalls.png">
+    <meta name="twitter:image:alt" content="GLCalls - Real-Time AI Voice Translation Over Live Phone Calls">
 
-    <!-- Favicon -->
+    <!-- Favicon & PWA Metadata -->
     <meta name="theme-color" content="#0052FF">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Fonts & Compiled Styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="/assets/tailwind.min.css">
 
     <!-- Schema.org Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -43,107 +50,145 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Person",
-          "name": "Rohit Sharma",
-          "alternateName": "Rohitberiwala",
-          "url": "https://www.glcalls.com",
-          "jobTitle": "Founder & Systems Engineer",
-          "worksFor": {
-            "@type": "Organization",
-            "name": "GLCalls",
-            "url": "https://www.glcalls.com"
+          "@type": "Organization",
+          "@id": "https://glcalls.com/#organization",
+          "name": "GLCalls",
+          "alternateName": "GLCalls by Luvent Technologies",
+          "url": "https://glcalls.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://glcalls.com/assets/logo.png",
+            "width": 512,
+            "height": 512
           },
           "sameAs": [
+            "https://www.instagram.com/glcalls/"
+          ],
+          "founder": {
+            "@id": "https://glcalls.com/#founder"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "rohit@glcalls.com",
+            "contactType": "customer support",
+            "availableLanguage": ["English", "Hindi", "Punjabi"]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://glcalls.com/#website",
+          "url": "https://glcalls.com/",
+          "name": "GLCalls",
+          "description": "Real-time bidirectional AI voice translation over live cellular and landline telephone calls across 33+ languages.",
+          "publisher": {
+            "@id": "https://glcalls.com/#organization"
+          },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://glcalls.com/#founder",
+          "name": "Rohit Sharma",
+          "alternateName": "Rohit Beriwala",
+          "url": "https://www.linkedin.com/in/rohit-beriwala/",
+          "jobTitle": "Founder & Lead Telephony / AI Systems Architect",
+          "worksFor": {
+            "@id": "https://glcalls.com/#organization"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/rohit-beriwala/",
             "https://github.com/Rohitberiwala"
           ]
         },
         {
-          "@type": "SoftwareApplication",
-          "@id": "https://www.glcalls.com/#software",
-          "name": "GLCalls (Global Live Calls)",
-          "applicationCategory": "CommunicationApplication",
-          "operatingSystem": "All (PSTN Cellular, Landline, Web, iOS, Android)",
-          "url": "https://www.glcalls.com",
-          "description": "Universal bidirectional real-time AI voice translation platform for standard PSTN phone calls and browser streams with sub-500ms latency across 50+ languages.",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
+          "@type": "Person",
+          "@id": "https://glcalls.com/#security-lead",
+          "name": "Harman Dhillon",
+          "jobTitle": "Security & Infrastructure Lead",
+          "url": "https://www.linkedin.com/in/harman-dhillon-ab0330247/",
+          "worksFor": {
+            "@id": "https://glcalls.com/#organization"
           },
-          "featureList": [
-            "Bidirectional real-time phone call voice translation",
-            "Zero-app required for callee (operates over regular mobile/landline networks)",
-            "Under 500ms glass-to-glass translation turnaround",
-            "Full global language coverage across 50+ languages with English-pivot routing",
-            "Carrier-grade PSTN streaming via G.711 μ-law 8kHz audio",
-            "Streaming Speech Recognition with 150ms acoustic endpointing",
-            "Low-Latency Neural Translation acceleration",
-            "Real-Time Neural Voice Synthesis at 1.15x natural speech speed"
+          "sameAs": [
+            "https://www.linkedin.com/in/harman-dhillon-ab0330247/"
           ]
         },
         {
-          "@type": "Organization",
-          "@id": "https://www.glcalls.com/#organization",
-          "name": "GLCalls by Luvent Technologies",
-          "url": "https://www.glcalls.com",
-          "logo": "https://www.glcalls.com/favicon.svg",
-          "founder": {
-            "@type": "Person",
-            "name": "Rohit Sharma",
-            "alternateName": "Rohit Beriwala",
-            "jobTitle": "Founder & Lead Telephony / AI Systems Architect",
-            "url": "https://www.linkedin.com/in/rohit-beriwala/",
-            "sameAs": [
-              "https://www.linkedin.com/in/rohit-beriwala/",
-              "https://github.com/Rohitberiwala"
-            ]
+          "@type": "SoftwareApplication",
+          "@id": "https://glcalls.com/#software",
+          "name": "GLCalls",
+          "applicationCategory": "CommunicationApplication",
+          "operatingSystem": "Android, iOS",
+          "url": "https://glcalls.com/",
+          "image": "https://glcalls.com/assets/og-glcalls.png",
+          "screenshot": [
+            "https://glcalls.com/assets/screens/dialpad.webp",
+            "https://glcalls.com/assets/screens/active-call.webp"
+          ],
+          "publisher": {
+            "@id": "https://glcalls.com/#organization"
           },
-          "employee": [
-            {
-              "@type": "Person",
-              "name": "Harman Dhillon",
-              "jobTitle": "Security & Infrastructure Lead",
-              "url": "https://www.linkedin.com/in/harman-dhillon-ab0330247/",
-              "sameAs": [
-                "https://www.linkedin.com/in/harman-dhillon-ab0330247/"
-              ]
-            }
+          "softwareVersion": "1.0.0-beta",
+          "releaseNotes": "Launching soon on iOS and Android; Android Beta v1.0.0-beta APK available via GitHub Releases.",
+          "description": "Real-time AI voice translation calling app for live phone calls across 33+ languages over standard cellular and landline networks. Receiver needs no app or internet.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/PreOrder",
+            "url": "https://glcalls.com/#contact"
+          },
+          "featureList": [
+            "Bidirectional real-time phone call voice translation",
+            "Zero-app required for callee (operates over standard mobile/landline networks)",
+            "Sub-400ms glass-to-glass translation turnaround target",
+            "33+ live languages with direct neural and English-pivot routing",
+            "Carrier-grade PSTN streaming via G.711 μ-law 8kHz audio",
+            "Zero persistent voice recording (ephemeral in-memory processing)"
           ]
         },
         {
           "@type": "FAQPage",
-          "@id": "https://www.glcalls.com/#faq",
+          "@id": "https://glcalls.com/#faq",
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "What is GLCalls (Global Live Calls)?",
+              "name": "What is GLCalls?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "GLCalls (Global Live Calls) is an enterprise real-time bidirectional AI voice translation telephony platform. It bridges live phone calls across 50+ languages—including Punjabi, Hindi, English, Spanish, German, French, Arabic, and Mandarin—with an end-to-end glass-to-glass latency under 500 milliseconds."
+                "text": "GLCalls is a real-time AI voice translation calling app for mobile and landline phone calls. You speak in your own language and the person on the other end hears your speech translated naturally in their language, while their reply is translated back to you in real time."
               }
             },
             {
               "@type": "Question",
-              "name": "Does the person receiving the call need an app to use GLCalls?",
+              "name": "Does the person I call need to install an app or have internet?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No. The person receiving the call receives a standard phone call on their existing cellular phone or landline via global PSTN telecom networks without requiring any app, internet connection, or technical setup."
+                "text": "No. The person receiving your call answers an ordinary cellular or landline phone call over standard carrier networks. They do not need the GLCalls app, an account, or an internet connection."
               }
             },
             {
               "@type": "Question",
-              "name": "Which languages does GLCalls support for live phone translation?",
+              "name": "How many languages does GLCalls support?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "GLCalls supports over 50 global and Indic languages including Punjabi, Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Urdu, Kannada, Malayalam, English, Spanish, French, German, Italian, Portuguese, Arabic, Mandarin Chinese, Japanese, Korean, Russian, and Turkish, utilizing high-speed English-pivot streaming for low-resource pairs."
+                "text": "GLCalls supports 33 canonical languages across Live HD, full real-time, and preview tiers — including English, Hindi, Punjabi, Spanish, French, German, Italian, Portuguese, Dutch, Polish, Ukrainian, Russian, Greek, Arabic, Japanese, Chinese, and Malay."
               }
             },
             {
               "@type": "Question",
-              "name": "How fast is GLCalls phone call translation?",
+              "name": "When will GLCalls be available on iOS and Android?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "GLCalls achieves a conversational turnaround between 350ms and 500ms by combining 150ms acoustic speech endpointing, low-latency neural translation streaming, and real-time neural voice synthesis."
+                "text": "GLCalls is launching soon on iOS and Android, with both App Store and Google Play store submissions in review. You can install the public Android v1.0.0-beta APK directly from GitHub Releases today."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does GLCalls record my phone calls or store voice audio?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Live audio streams exist ephemerally in volatile memory only during translation and are discarded immediately afterward. GLCalls does not record calls or retain voice audio to disk."
               }
             }
           ]
@@ -151,46 +196,13 @@
       ]
     }
     </script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        background: '#ffffff',
-                        foreground: '#092634',
-                        card: '#ffffff',
-                        border: '#EFE9D7',
-                        muted: '#0D4C3C',
-                        accent: '#D78B30',
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'Consolas', 'monospace'],
-                    }
-                }
-            }
-        }
-    </script>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
-
-        * {
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        body {
-            background-color: #ffffff;
-            color: #092634;
-        }
-
         .border-subtle { border-color: #EFE9D7; }
         .bg-card { background-color: #ffffff; }
         .text-muted { color: #0D4C3C; }
 
         ::selection {
-            background-color: rgba(9, 38, 52, 0.1);
+            background-color: rgba(0, 82, 255, 0.12);
         }
 
         .status-dot {
@@ -199,6 +211,7 @@
             height: 6px;
             border-radius: 50%;
             background-color: #22c55e;
+            animation: status-pulse 2s ease-in-out infinite;
         }
 
         @keyframes status-pulse {
@@ -206,28 +219,6 @@
             50% { opacity: 0.5; }
         }
 
-        .status-dot {
-            animation: status-pulse 2s ease-in-out infinite;
-        }
-
-        :focus-visible {
-            outline: 2px solid #092634;
-            outline-offset: 2px;
-        }
-
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            white-space: nowrap;
-            border-width: 0;
-        }
-
-        /* Showcase progress bar animation */
         .showcase-progress-bar {
             width: 0%;
             transition: width 5.5s linear;
@@ -241,13 +232,16 @@
     </style>
 </head>
 <body class="font-sans antialiased">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[200] focus:px-4 focus:py-2 focus:rounded-md focus:bg-[#0052FF] focus:text-white focus:text-sm focus:font-semibold">
+        Skip to main content
+    </a>
 
     <!-- Navigation -->
     <header class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-sm border-b" style="border-color: #EFE9D7;">
         <div class="container mx-auto px-6">
             <div class="flex justify-between items-center h-16">
                 <div class="flex items-center gap-4">
-                    <a href="index.html" class="flex items-center gap-3">
+                    <a href="/" class="flex items-center gap-3">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-9 h-9 flex-shrink-0" aria-hidden="true">
                             <rect x="0" y="0" width="1024" height="1024" rx="224" fill="#0052FF"/>
                             <g transform="translate(512, 512) scale(1.2291845) translate(-528.5000, -493.0000)">
@@ -262,23 +256,23 @@
                         </svg>
                         <div>
                             <div class="font-bold text-base tracking-tight" style="color: #092634;">GLCalls</div>
-                            <div class="text-[10px] font-mono tracking-wider font-semibold" style="color: #0D4C3C;">GLOBAL LIVE CALLS • LUVENT</div>
+                            <div class="text-[10px] font-mono tracking-wider font-semibold" style="color: #0D4C3C;">GLOBAL LIVE CALLS</div>
                         </div>
                     </a>
                     <span class="hidden sm:inline-flex items-center px-2.5 py-1 border rounded-md text-[11px] font-mono" style="background-color: #F4F1EB; border-color: #EFE9D7; color: #0D4C3C;">
                         <span class="status-dot mr-1.5"></span>
-                        LIVE BETA v1.0
+                        iOS &amp; ANDROID · BETA
                     </span>
                 </div>
 
-                <nav class="hidden md:flex items-center gap-8">
-                    <a href="#preview" class="text-sm font-medium text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Inside the App</a>
-                    <a href="#languages" class="text-sm font-medium text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Languages</a>
-                    <a href="#benchmarks" class="text-sm font-medium text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Benchmarks</a>
-                    <a href="#leadership" class="text-sm font-medium text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Founder & Team</a>
-                    <a href="https://github.com/Rohitberiwala/Glcalls/releases" target="_blank" rel="noopener noreferrer" class="px-4 py-2 text-white bg-[#092634] hover:bg-[#0D4C3C] focus-visible:bg-[#0D4C3C] rounded-md transition-colors font-medium text-sm flex items-center gap-2">
-                        <svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 24 24"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.414 13.8533 8.077 12 8.077s-3.5902.337-5.1367.8727L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/></svg>
-                        Download APK
+                <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6">
+                    <a href="#how-it-works" class="text-sm font-medium text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">How It Works</a>
+                    <a href="/languages" class="text-sm font-medium text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Languages</a>
+                    <a href="/use-cases" class="text-sm font-medium text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Use Cases</a>
+                    <a href="#faq" class="text-sm font-medium text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">FAQ</a>
+                    <a href="https://github.com/Rohitberiwala/Glcalls/releases" target="_blank" rel="noopener noreferrer" class="px-4 py-2 text-white bg-[#0052FF] hover:bg-[#0040CC] focus-visible:bg-[#0040CC] rounded-md transition-colors font-medium text-sm flex items-center gap-2">
+                        <svg aria-hidden="true" class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.414 13.8533 8.077 12 8.077s-3.5902.337-5.1367.8727L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/></svg>
+                        Android Beta APK
                     </a>
                 </nav>
 
@@ -293,15 +287,16 @@
 
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t" style="border-color: #EFE9D7;">
             <div class="px-6 py-4 space-y-3">
-                <a href="#preview" class="block py-2 font-medium text-sm text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Inside the App</a>
-                <a href="#languages" class="block py-2 font-medium text-sm text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Languages</a>
-                <a href="#benchmarks" class="block py-2 font-medium text-sm text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Benchmarks</a>
-                <a href="#leadership" class="block py-2 font-medium text-sm text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Founder & Team</a>
-                <a href="https://github.com/Rohitberiwala/Glcalls/releases" target="_blank" rel="noopener noreferrer" class="block w-full px-4 py-2.5 text-white bg-[#092634] hover:bg-[#0D4C3C] focus-visible:bg-[#0D4C3C] rounded-md text-center font-medium text-sm transition-colors">Download APK (Live Beta)</a>
+                <a href="#how-it-works" class="block py-2 font-medium text-sm text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">How It Works</a>
+                <a href="/languages" class="block py-2 font-medium text-sm text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Languages</a>
+                <a href="/use-cases" class="block py-2 font-medium text-sm text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Use Cases</a>
+                <a href="#faq" class="block py-2 font-medium text-sm text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">FAQ</a>
+                <a href="https://github.com/Rohitberiwala/Glcalls/releases" target="_blank" rel="noopener noreferrer" class="block w-full px-4 py-2.5 text-white bg-[#0052FF] hover:bg-[#0040CC] focus-visible:bg-[#0040CC] rounded-md text-center font-medium text-sm transition-colors">Download Android Beta APK</a>
             </div>
         </div>
     </header>
 
+    <main id="main-content">
     <!-- Hero Section -->
     <section class="pt-32 pb-20 px-6" style="background-color: #F4F1EB;" aria-labelledby="hero-heading">
         <div class="container mx-auto max-w-7xl">
@@ -310,7 +305,7 @@
                 <div class="lg:col-span-7 flex flex-col justify-center text-left space-y-6">
                     <div class="inline-flex items-center gap-2 px-3 py-1.5 border rounded-md text-xs font-mono w-fit" style="background-color: #EFE9D7; border-color: #EFE9D7; color: #0D4C3C;">
                         <span class="status-dot"></span>
-                        PRODUCTION PSTN TELEPHONY INFRASTRUCTURE
+                        iOS &amp; ANDROID — LAUNCHING SOON (ANDROID BETA AVAILABLE)
                     </div>
 
                     <h1 id="hero-heading" class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1]" style="color: #092634;">
@@ -319,35 +314,35 @@
                     </h1>
 
                     <p class="text-base sm:text-lg leading-relaxed max-w-xl" style="color: #0D4C3C;">
-                        Call anyone in the world in your native tongue. GLCalls translates two-way phone calls in real time across 33+ live languages over standard cellular and landline carriers. The receiver needs no app or internet. Sub-400ms glass-to-glass latency.
+                        Speak your own language on live phone calls and hear the other person translated in real time across 33+ languages. Call any cellular or landline number — the person you call needs no app or internet.
                     </p>
 
                     <div class="flex flex-wrap gap-3 pt-2">
-                        <a href="https://github.com/Rohitberiwala/Glcalls/releases" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 text-white bg-[#092634] hover:bg-[#0D4C3C] focus-visible:bg-[#0D4C3C] rounded-lg font-semibold transition-all flex items-center gap-2.5 shadow-sm hover:shadow">
-                            <svg class="w-5 h-5 text-emerald-400" fill="currentColor" viewBox="0 0 24 24"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.414 13.8533 8.077 12 8.077s-3.5902.337-5.1367.8727L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/></svg>
-                            Download Android APK (v1.0 Beta)
+                        <a href="https://github.com/Rohitberiwala/Glcalls/releases" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 text-white bg-[#0052FF] hover:bg-[#0040CC] focus-visible:bg-[#0040CC] rounded-lg font-semibold transition-all flex items-center gap-2.5 shadow-sm hover:shadow">
+                            <svg aria-hidden="true" class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.414 13.8533 8.077 12 8.077s-3.5902.337-5.1367.8727L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/></svg>
+                            Download Android Beta APK (v1.0.0)
                         </a>
-                        <a href="#preview" class="px-5 py-3.5 bg-white border border-[#EFE9D7] text-[#092634] hover:bg-[#F4F1EB] focus-visible:bg-[#F4F1EB] rounded-lg font-medium transition-all flex items-center gap-2">
-                            <span>Inside the App</span>
-                            <svg class="w-4 h-4 text-[#0D4C3C]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        <a href="#how-it-works" class="px-5 py-3.5 bg-white border border-[#EFE9D7] text-[#092634] hover:bg-[#F4F1EB] focus-visible:bg-[#F4F1EB] rounded-lg font-medium transition-all flex items-center gap-2">
+                            <span>How It Works</span>
+                            <svg aria-hidden="true" class="w-4 h-4 text-[#0052FF]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                         </a>
                         <button type="button" data-open-demo class="px-5 py-3.5 bg-white border border-[#092634] text-[#092634] hover:bg-[#092634] hover:text-white focus-visible:bg-[#092634] focus-visible:text-white rounded-lg font-semibold transition-all flex items-center gap-2 shadow-sm cursor-pointer">
-                            <svg class="w-4 h-4 text-[#D78B30]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                            <svg class="w-4 h-4 text-[#0052FF]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                             <span>Watch Raw Demo</span>
                         </button>
                     </div>
 
                     <!-- Platform Badges & Direct APK Availability -->
-                    <div class="flex flex-wrap items-center gap-3 pt-1 text-xs" role="group" aria-label="Platform download options">
+                    <div class="flex flex-wrap items-center gap-3 pt-1 text-xs" role="group" aria-label="Platform release status">
                         <a href="https://github.com/Rohitberiwala/Glcalls/releases" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 bg-white border border-emerald-300 text-[#092634] hover:bg-emerald-50 rounded-lg font-mono flex items-center gap-2 shadow-xs transition-colors">
                             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                            <span class="font-semibold">Direct APK (v1.0.0-beta)</span>
+                            <span class="font-semibold">Android Beta (v1.0.0-beta)</span>
                             <span class="text-zinc-300">|</span>
-                            <span class="text-emerald-800">GitHub Verified</span>
+                            <span class="text-emerald-800">GitHub Releases</span>
                         </a>
-                        <div class="px-3 py-1.5 rounded-lg border border-zinc-200/80 bg-white/80 text-[11px] text-zinc-600 flex items-center gap-1.5">
-                            <svg class="w-3.5 h-3.5 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/></svg>
-                            <span>Google Play & iOS App Store: Review in Progress</span>
+                        <div class="px-3 py-1.5 rounded-lg border border-zinc-200/80 bg-white/80 text-[11px] text-zinc-700 flex items-center gap-1.5">
+                            <svg aria-hidden="true" class="w-3.5 h-3.5 text-[#0052FF]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/></svg>
+                            <span>iOS App Store &amp; Google Play: Launching Soon</span>
                         </div>
                     </div>
 
@@ -392,12 +387,12 @@
                             <div class="relative rounded-[40px] overflow-hidden bg-[#FAFCFE] aspect-[9/19.5] border border-black/40 shadow-inner">
                                 <!-- Screen 1: Instant Carrier Dialpad -->
                                 <div id="hero-screen-dialer" class="hero-screen-layer absolute inset-0 transition-opacity duration-300 opacity-100 z-10">
-                                    <img src="./assets/screens/dialpad.webp" alt="GLCalls Instant Dialer screen showing Punjabi to English translation" width="786" height="1704" class="w-full h-full object-cover object-top block" loading="eager" decoding="async">
+                                    <img src="./assets/screens/dialpad.webp" alt="GLCalls Instant Dialer screen showing Punjabi to English translation" width="786" height="1704" class="w-full h-full object-cover object-top block" loading="eager" fetchpriority="high" decoding="async">
                                 </div>
 
                                 <!-- Screen 2: Active Telephony Call -->
                                 <div id="hero-screen-call" class="hero-screen-layer absolute inset-0 transition-opacity duration-300 opacity-0 z-0 pointer-events-none">
-                                    <img src="./assets/screens/active-call.webp" alt="GLCalls Active Call screen with live speech transcription and carrier telemetry" width="786" height="1704" class="w-full h-full object-cover object-top block" loading="eager" decoding="async">
+                                    <img src="./assets/screens/active-call.webp" alt="GLCalls Active Call screen with live speech transcription and carrier telemetry" width="786" height="1704" class="w-full h-full object-cover object-top block" loading="lazy" decoding="async">
                                 </div>
                             </div>
 
@@ -410,6 +405,45 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: How GLCalls Works -->
+    <section id="how-it-works" class="py-20 px-6 bg-white border-t border-[#EFE9D7]" aria-labelledby="how-heading">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 border rounded-md text-xs font-mono mb-4" style="background-color: #EFE9D7; border-color: #EFE9D7; color: #0D4C3C;">
+                    THREE SIMPLE STEPS
+                </div>
+                <h2 id="how-heading" class="text-3xl md:text-4xl font-bold tracking-tight text-[#092634]">How GLCalls Works</h2>
+                <p class="text-base text-[#0D4C3C] max-w-2xl mx-auto mt-3">
+                    Place normal international or local phone calls while GLCalls translates both voices in real time.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <article class="bg-[#F4F1EB]/60 border border-[#EFE9D7] rounded-xl p-6">
+                    <div class="w-9 h-9 rounded-lg bg-[#0052FF] text-white font-mono font-bold text-sm flex items-center justify-center mb-4">01</div>
+                    <h3 class="text-lg font-bold text-[#092634] mb-2">Pick Your Languages</h3>
+                    <p class="text-sm leading-relaxed text-[#0D4C3C]">
+                        Sign in quickly with 6-digit email verification, choose the language you speak, and pick the language your listener understands across 33+ supported languages.
+                    </p>
+                </article>
+                <article class="bg-[#F4F1EB]/60 border border-[#EFE9D7] rounded-xl p-6">
+                    <div class="w-9 h-9 rounded-lg bg-[#0052FF] text-white font-mono font-bold text-sm flex items-center justify-center mb-4">02</div>
+                    <h3 class="text-lg font-bold text-[#092634] mb-2">Call Any Phone Number</h3>
+                    <p class="text-sm leading-relaxed text-[#0D4C3C]">
+                        Dial any regular mobile or landline worldwide over standard carrier PSTN networks. The person you call answers a normal call with zero app or internet required.
+                    </p>
+                </article>
+                <article class="bg-[#F4F1EB]/60 border border-[#EFE9D7] rounded-xl p-6">
+                    <div class="w-9 h-9 rounded-lg bg-[#0052FF] text-white font-mono font-bold text-sm flex items-center justify-center mb-4">03</div>
+                    <h3 class="text-lg font-bold text-[#092634] mb-2">Speak Naturally Live</h3>
+                    <p class="text-sm leading-relaxed text-[#0D4C3C]">
+                        Talk normally on both sides. GLCalls streams speech recognition, neural translation, and spoken voice synthesis two ways with a sub-400ms latency target and live subtitles.
+                    </p>
+                </article>
             </div>
         </div>
     </section>
@@ -482,7 +516,7 @@
                                     <span class="text-xs font-mono font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">HD Neural</span>
                                 </div>
                                 <p class="text-sm text-[#0D4C3C] mt-1.5 leading-relaxed">
-                                    Deep native support for Punjabi, Hindi, Bengali, Spanish, German, Mandarin, Arabic, and 26+ more with high-speed direct neural models.
+                                    Live HD tuning for English, Hindi, Punjabi, Spanish, French, and German, plus 27 more supported languages with bidirectional streaming.
                                 </p>
                             </div>
                         </div>
@@ -521,15 +555,15 @@
                                 </div>
 
                                 <div id="showcase-screen-1" class="showcase-screen-layer absolute inset-0 transition-opacity duration-300 opacity-0 z-0 pointer-events-none" role="tabpanel" aria-labelledby="showcase-tab-1">
-                                    <img src="./assets/screens/select-region.webp" alt="GLCalls Global Carrier Edge Routing" width="786" height="1704" class="w-full h-full object-cover object-top block" loading="eager" decoding="async">
+                                    <img src="./assets/screens/select-region.webp" alt="GLCalls Global Carrier Edge Routing" width="786" height="1704" class="w-full h-full object-cover object-top block" loading="lazy" decoding="async">
                                 </div>
 
                                 <div id="showcase-screen-2" class="showcase-screen-layer absolute inset-0 transition-opacity duration-300 opacity-0 z-0 pointer-events-none" role="tabpanel" aria-labelledby="showcase-tab-2">
-                                    <img src="./assets/screens/languages-list.webp" alt="GLCalls 33+ Live Regional Languages" width="786" height="1704" class="w-full h-full object-cover object-top block" loading="eager" decoding="async">
+                                    <img src="./assets/screens/languages-list.webp" alt="GLCalls 33+ Live Regional Languages" width="786" height="1704" class="w-full h-full object-cover object-top block" loading="lazy" decoding="async">
                                 </div>
 
                                 <div id="showcase-screen-3" class="showcase-screen-layer absolute inset-0 transition-opacity duration-300 opacity-0 z-0 pointer-events-none" role="tabpanel" aria-labelledby="showcase-tab-3">
-                                    <img src="./assets/screens/voice-settings.webp" alt="GLCalls Neural Voice Clone and Audio Settings" width="786" height="1704" class="w-full h-full object-cover object-top block" loading="eager" decoding="async">
+                                    <img src="./assets/screens/voice-settings.webp" alt="GLCalls Neural Voice Clone and Audio Settings" width="786" height="1704" class="w-full h-full object-cover object-top block" loading="lazy" decoding="async">
                                 </div>
                             </div>
 
@@ -558,7 +592,7 @@
                 <!-- Card 1: Cross-Border Business -->
                 <div class="bg-white border rounded-lg p-8 hover:shadow-md transition-shadow" style="border-color: #EFE9D7;">
                     <div class="w-12 h-12 rounded-md flex items-center justify-center mb-6" style="background-color: #092634;">
-                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                        <svg aria-hidden="true" class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
                         </svg>
                     </div>
@@ -571,7 +605,7 @@
                 <!-- Card 2: Families & Elderly -->
                 <div class="bg-white border rounded-lg p-8 hover:shadow-md transition-shadow" style="border-color: #EFE9D7;">
                     <div class="w-12 h-12 rounded-md flex items-center justify-center mb-6" style="background-color: #092634;">
-                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                        <svg aria-hidden="true" class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
                         </svg>
                     </div>
@@ -584,7 +618,7 @@
                 <!-- Card 3: Travel & Immigration -->
                 <div class="bg-white border rounded-lg p-8 hover:shadow-md transition-shadow" style="border-color: #EFE9D7;">
                     <div class="w-12 h-12 rounded-md flex items-center justify-center mb-6" style="background-color: #092634;">
-                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                        <svg aria-hidden="true" class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
                         </svg>
                     </div>
@@ -601,7 +635,7 @@
     <section id="languages" class="py-20 px-6 border-t border-[#EFE9D7]" style="background-color: #EFE9D7;">
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold mb-3 tracking-tight" style="color: #092634;">50+ Language Corridors</h2>
+                <h2 class="text-3xl font-bold mb-3 tracking-tight" style="color: #092634;">33+ Live Languages</h2>
                 <p style="color: #0D4C3C;">Direct neural translation and high-speed English-pivot streaming</p>
             </div>
 
@@ -631,15 +665,15 @@
                 </div>
 
                 <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇮🇳</div>
-                    <div class="text-sm font-semibold mb-1">বাংলা</div>
-                    <div class="text-xs text-muted">Bengali</div>
+                    <div class="text-2xl mb-2">🇮🇹</div>
+                    <div class="text-sm font-semibold mb-1">Italiano</div>
+                    <div class="text-xs text-muted">Italian</div>
                 </div>
 
                 <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇮🇳</div>
-                    <div class="text-sm font-semibold mb-1">தமிழ்</div>
-                    <div class="text-xs text-muted">Tamil</div>
+                    <div class="text-2xl mb-2">🇵🇹</div>
+                    <div class="text-sm font-semibold mb-1">Português</div>
+                    <div class="text-xs text-muted">Portuguese</div>
                 </div>
 
                 <!-- English -->
@@ -688,14 +722,17 @@
                 </div>
 
                 <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇰🇷</div>
-                    <div class="text-sm font-semibold mb-1">한국어</div>
-                    <div class="text-xs text-muted">Korean</div>
+                    <div class="text-2xl mb-2">🇳🇱</div>
+                    <div class="text-sm font-semibold mb-1">Nederlands</div>
+                    <div class="text-xs text-muted">Dutch</div>
                 </div>
             </div>
 
-            <div class="text-center mt-8">
-                <p class="text-sm text-zinc-600">+ 40 more languages supported via English-pivot streaming</p>
+            <div class="text-center mt-8 space-y-3">
+                <p class="text-sm text-zinc-600">+ 21 more canonical languages across Europe and Asia (28 full real-time, 5 preview)</p>
+                <a href="/languages" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0052FF] hover:underline">
+                    View all 33 supported languages →
+                </a>
             </div>
         </div>
     </section>
@@ -779,15 +816,15 @@
                     </div>
                     <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-4 mt-6 border-t border-[#EFE9D7]/60">
                         <a href="https://www.linkedin.com/in/rohit-beriwala/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#0A66C2] text-white hover:bg-[#084e96] transition-colors">
-                            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            <svg aria-hidden="true" class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
                             LinkedIn Profile
                         </a>
                         <a href="https://github.com/Rohitberiwala" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#24292e] text-white hover:bg-[#1b1f23] transition-colors">
-                            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                            <svg aria-hidden="true" class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
                             GitHub Profile
                         </a>
                         <a href="mailto:rohit@glcalls.com" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-[#EFE9D7] text-[#092634] hover:bg-[#F4F1EB] transition-colors">
-                            <svg class="w-3.5 h-3.5 text-[#0D4C3C]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            <svg aria-hidden="true" class="w-3.5 h-3.5 text-[#0D4C3C]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                             rohit@glcalls.com
                         </a>
                     </div>
@@ -816,11 +853,11 @@
                     </div>
                     <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-4 mt-6 border-t border-[#EFE9D7]/60">
                         <a href="https://www.linkedin.com/in/harman-dhillon-ab0330247/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#0A66C2] text-white hover:bg-[#084e96] transition-colors">
-                            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            <svg aria-hidden="true" class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
                             LinkedIn Profile
                         </a>
                         <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border text-[#0D4C3C] bg-[#F4F1EB]" style="border-color: #EFE9D7;">
-                            <svg class="w-3.5 h-3.5 text-[#0D4C3C]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            <svg aria-hidden="true" class="w-3.5 h-3.5 text-[#0D4C3C]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
                             Sydney, Australia
                         </span>
                     </div>
@@ -838,9 +875,42 @@
                     <p class="text-xs text-zinc-600 leading-relaxed">Audio streams exist in volatile memory buffers only during translation (&lt; 500ms) and are immediately scrubbed. Zero recording, zero training on voice.</p>
                 </div>
                 <div class="bg-white border rounded-lg p-5" style="border-color: #EFE9D7;">
-                    <div class="font-bold text-sm mb-1" style="color: #092634;">Live Beta Release</div>
-                    <p class="text-xs text-zinc-600 leading-relaxed">Android client is distributed directly via signed APKs on GitHub Releases during the carrier verification phase prior to Play Store public launch.</p>
+                    <div class="font-bold text-sm mb-1" style="color: #092634;">Android Beta &amp; Store Review</div>
+                    <p class="text-xs text-zinc-600 leading-relaxed">GLCalls is launching soon on iOS and Android. Our Android v1.0.0-beta APK is available today on GitHub Releases while store listings complete review.</p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section (Matches JSON-LD FAQPage Verbatim) -->
+    <section id="faq" class="py-20 px-6 border-t bg-[#F4F1EB]" style="border-color: #EFE9D7;" aria-labelledby="faq-heading">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 id="faq-heading" class="text-3xl md:text-4xl font-bold tracking-tight mb-3" style="color: #092634;">Frequently Asked Questions</h2>
+                <p class="text-base" style="color: #0D4C3C;">Clear answers on how GLCalls works, language support, privacy, and platform availability.</p>
+            </div>
+
+            <div class="space-y-4">
+                <article class="bg-white border border-[#EFE9D7] rounded-xl p-6">
+                    <h3 class="text-base font-bold mb-2" style="color: #092634;">What is GLCalls?</h3>
+                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">GLCalls is a real-time AI voice translation calling app for mobile and landline phone calls. You speak in your own language and the person on the other end hears your speech translated naturally in their language, while their reply is translated back to you in real time.</p>
+                </article>
+                <article class="bg-white border border-[#EFE9D7] rounded-xl p-6">
+                    <h3 class="text-base font-bold mb-2" style="color: #092634;">Does the person I call need to install an app or have internet?</h3>
+                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">No. The person receiving your call answers an ordinary cellular or landline phone call over standard carrier networks. They do not need the GLCalls app, an account, or an internet connection.</p>
+                </article>
+                <article class="bg-white border border-[#EFE9D7] rounded-xl p-6">
+                    <h3 class="text-base font-bold mb-2" style="color: #092634;">How many languages does GLCalls support?</h3>
+                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">GLCalls supports 33 canonical languages across Live HD, full real-time, and preview tiers — including English, Hindi, Punjabi, Spanish, French, German, Italian, Portuguese, Dutch, Polish, Ukrainian, Russian, Greek, Arabic, Japanese, Chinese, and Malay.</p>
+                </article>
+                <article class="bg-white border border-[#EFE9D7] rounded-xl p-6">
+                    <h3 class="text-base font-bold mb-2" style="color: #092634;">When will GLCalls be available on iOS and Android?</h3>
+                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">GLCalls is launching soon on iOS and Android, with both App Store and Google Play store submissions in review. You can install the public Android v1.0.0-beta APK directly from GitHub Releases today.</p>
+                </article>
+                <article class="bg-white border border-[#EFE9D7] rounded-xl p-6">
+                    <h3 class="text-base font-bold mb-2" style="color: #092634;">Does GLCalls record my phone calls or store voice audio?</h3>
+                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">No. Live audio streams exist ephemerally in volatile memory only during translation and are discarded immediately afterward. GLCalls does not record calls or retain voice audio to disk.</p>
+                </article>
             </div>
         </div>
     </section>
@@ -848,27 +918,28 @@
     <!-- Download & Access Section -->
     <section id="contact" class="py-20 px-6 border-t bg-white" style="border-color: #EFE9D7;">
         <div class="container mx-auto max-w-3xl text-center">
-            <h2 class="text-4xl font-bold mb-4" style="color: #092634;">Try GLCalls Live Beta</h2>
+            <h2 class="text-4xl font-bold mb-4" style="color: #092634;">Try GLCalls Android Beta</h2>
             <p class="text-base mb-8 max-w-xl mx-auto" style="color: #0D4C3C;">
-                Download the Android APK, enter your phone number, and experience instant bidirectional phone call translation over live telephone networks.
+                iOS &amp; Android launching soon. Download the public Android Beta APK, verify quickly with 6-digit email OTP sign-in, dial any mobile or landline number, and experience live two-way voice translation.
             </p>
 
             <div class="flex flex-col sm:flex-row gap-4 justify-center mb-10">
-                <a href="https://github.com/Rohitberiwala/Glcalls/releases" target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 text-white bg-[#092634] hover:bg-[#0D4C3C] focus-visible:bg-[#0D4C3C] rounded-md font-semibold transition-all flex items-center justify-center gap-2 shadow-sm">
-                    <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 24 24"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.414 13.8533 8.077 12 8.077s-3.5902.337-5.1367.8727L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/></svg>
+                <a href="https://github.com/Rohitberiwala/Glcalls/releases" target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 text-white bg-[#0052FF] hover:bg-[#0040CC] focus-visible:bg-[#0040CC] rounded-md font-semibold transition-all flex items-center justify-center gap-2 shadow-sm">
+                    <svg aria-hidden="true" class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.414 13.8533 8.077 12 8.077s-3.5902.337-5.1367.8727L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/></svg>
                     Download Android APK (v1.0.0-beta)
                 </a>
-                <a href="mailto:rohit@glcalls.com?subject=GLCalls Enterprise / Startup Program Inquiry" class="px-8 py-3.5 bg-white border border-[#EFE9D7] text-[#092634] hover:bg-[#F4F1EB] focus-visible:bg-[#F4F1EB] rounded-md font-semibold transition-all">
+                <a href="mailto:rohit@glcalls.com?subject=GLCalls Enterprise / Early Access Inquiry" class="px-8 py-3.5 bg-white border border-[#EFE9D7] text-[#092634] hover:bg-[#F4F1EB] focus-visible:bg-[#F4F1EB] rounded-md font-semibold transition-all">
                     Contact Founder
                 </a>
             </div>
 
             <div class="text-sm space-y-2" style="color: #0D4C3C;">
-                <p>Official Contact: <a href="mailto:rohit@glcalls.com" class="text-[#092634] font-semibold hover:text-[#D78B30] focus-visible:text-[#D78B30] transition-colors">rohit@glcalls.com</a></p>
-                <p>Website: <a href="https://www.glcalls.com" class="text-[#092634] font-semibold hover:underline">glcalls.com</a></p>
+                <p>Official Contact: <a href="mailto:rohit@glcalls.com" class="text-[#092634] font-semibold hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">rohit@glcalls.com</a></p>
+                <p>Website: <a href="https://glcalls.com/" class="text-[#092634] font-semibold hover:underline">https://glcalls.com</a></p>
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer class="py-12 px-6 border-t bg-white" style="border-color: #EFE9D7;">
@@ -890,40 +961,44 @@
                         </svg>
                         <span class="font-bold" style="color: #092634;">GLCalls</span>
                     </div>
-                    <p class="text-xs" style="color: #0D4C3C;">Real-time bidirectional AI voice translation over live PSTN telephony networks by GLCalls.</p>
+                    <p class="text-xs" style="color: #0D4C3C;">Real-time bidirectional AI voice translation over live PSTN telephony networks across 33+ languages.</p>
                 </div>
 
                 <div>
-                    <h4 class="font-bold mb-3 text-sm" style="color: #092634;">Product</h4>
+                    <p class="font-bold mb-3 text-sm" style="color: #092634;">Product</p>
                     <ul class="space-y-2 text-sm" style="color: #0D4C3C;">
-                        <li><a href="#benchmarks" class="text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Benchmarks</a></li>
-                        <li><a href="https://github.com/Rohitberiwala/Glcalls/releases" target="_blank" rel="noopener noreferrer" class="text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Download Android APK</a></li>
+                        <li><a href="#how-it-works" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">How It Works</a></li>
+                        <li><a href="/languages" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Supported Languages</a></li>
+                        <li><a href="/use-cases" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Use Cases</a></li>
+                        <li><a href="#faq" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">FAQ</a></li>
+                        <li><a href="https://github.com/Rohitberiwala/Glcalls/releases" target="_blank" rel="noopener noreferrer" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Download Android APK</a></li>
                     </ul>
                 </div>
 
                 <div>
-                    <h4 class="font-bold mb-3 text-sm" style="color: #092634;">Leadership & Legal</h4>
+                    <p class="font-bold mb-3 text-sm" style="color: #092634;">Leadership &amp; Legal</p>
                     <ul class="space-y-2 text-sm" style="color: #0D4C3C;">
-                        <li><a href="https://www.linkedin.com/in/rohit-beriwala/" target="_blank" rel="noopener noreferrer" class="text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Founder LinkedIn</a></li>
-                        <li><a href="https://github.com/Rohitberiwala" rel="me" target="_blank" rel="noopener noreferrer" class="text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">GitHub</a></li>
-                        <li><a href="terms.html" class="text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Terms of Service</a></li>
-                        <li><a href="privacy.html" class="text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Privacy Policy</a></li>
+                        <li><a href="https://www.linkedin.com/in/rohit-beriwala/" target="_blank" rel="noopener noreferrer" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Founder LinkedIn</a></li>
+                        <li><a href="https://github.com/Rohitberiwala" rel="me noopener noreferrer" target="_blank" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">GitHub</a></li>
+                        <li><a href="/terms" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Terms of Service</a></li>
+                        <li><a href="/privacy" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Privacy Policy</a></li>
                     </ul>
                 </div>
 
                 <div>
-                    <h4 class="font-bold mb-3 text-sm" style="color: #092634;">Contact</h4>
+                    <p class="font-bold mb-3 text-sm" style="color: #092634;">Contact &amp; Social</p>
                     <ul class="space-y-2 text-sm" style="color: #0D4C3C;">
-                        <li><a href="mailto:rohit@glcalls.com" class="text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">rohit@glcalls.com</a></li>
-                        <li>glcalls.com</li>
-                        <li><a href="mailto:enterprise@glcalls.com" class="text-[#0D4C3C] hover:text-[#092634] focus-visible:text-[#092634] transition-colors">Carrier & Enterprise Support</a></li>
+                        <li><a href="mailto:rohit@glcalls.com" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">rohit@glcalls.com</a></li>
+                        <li><a href="https://glcalls.com/" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">glcalls.com</a></li>
+                        <li><a href="https://www.instagram.com/glcalls/" target="_blank" rel="noopener noreferrer" aria-label="GLCalls on Instagram" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Instagram (@glcalls)</a></li>
+                        <li><a href="mailto:enterprise@glcalls.com" class="text-[#0D4C3C] hover:text-[#0052FF] focus-visible:text-[#0052FF] transition-colors">Carrier &amp; Enterprise Support</a></li>
                     </ul>
                 </div>
             </div>
 
             <div class="border-t pt-6 flex flex-col md:flex-row justify-between items-center text-xs" style="border-color: #EFE9D7; color: #0D4C3C;">
                 <p>© 2026 GLCalls by Luvent Technologies. All rights reserved.</p>
-                <p class="mt-4 md:mt-0">Built with production PSTN telephony infrastructure</p>
+                <p class="mt-4 md:mt-0">Real-time voice translation over standard PSTN phone networks</p>
             </div>
         </div>
     </footer>
@@ -938,12 +1013,12 @@
                     <h3 id="demo-modal-title" class="text-xs font-mono font-semibold tracking-wider text-white uppercase">RAW LIVE DEMO • WORKING BETA</h3>
                 </div>
                 <button type="button" id="demo-modal-close" class="text-zinc-400 hover:text-white transition-colors p-1.5 rounded-lg hover:bg-white/10 focus-visible:bg-white/10 cursor-pointer" aria-label="Close demo modal">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                    <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                 </button>
             </div>
             <!-- Video Player Body -->
             <div class="relative bg-black flex items-center justify-center">
-                <video id="demo-video-player" src="./assets/demo.mp4" controls playsinline preload="metadata" class="w-full max-h-[72vh] object-contain bg-[#0B0F17] block">
+                <video id="demo-video-player" src="./assets/demo.mp4" controls playsinline preload="none" class="w-full max-h-[72vh] object-contain bg-[#0B0F17] block">
                     Your browser does not support the video tag.
                 </video>
             </div>

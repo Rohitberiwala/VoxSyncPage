@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gl-bg: 255 255 255;
+  --gl-fg: 9 38 52;
+  --gl-card: 255 255 255;
+  --gl-border: 239 233 215;
+  --gl-border-alpha: 1;
+  --gl-muted: 13 76 60;
+  --gl-accent: 0 82 255;
+}
+
+body.legal-theme {
+  --gl-bg: 255 255 255;
+  --gl-fg: 9 9 11;
+  --gl-card: 255 255 255;
+  --gl-border: 228 228 231;
+  --gl-border-alpha: 1;
+  --gl-muted: 82 82 91;
+  --gl-accent: 0 82 255;
+}
+
+html.dark {
+  --gl-bg: 8 9 10;
+  --gl-fg: 255 255 255;
+  --gl-card: 15 16 17;
+  --gl-border: 255 255 255;
+  --gl-border-alpha: 0.1;
+  --gl-muted: 15 16 17;
+  --gl-accent: 56 189 248;
+}
+
+@layer base {
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: rgb(var(--gl-bg));
+    color: rgb(var(--gl-fg));
+  }
+
+  :focus-visible {
+    outline: 2px solid #0052FF;
+    outline-offset: 2px;
+  }
+}
+
+.border-subtle {
+  border-color: rgb(var(--gl-border) / var(--gl-border-alpha, 1));
+}
+
+.bg-card {
+  background-color: rgb(var(--gl-card));
+}
+
+.text-muted {
+  color: rgb(var(--gl-muted));
+}

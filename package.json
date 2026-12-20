@@ -1,0 +1,14 @@
+{
+  "name": "glcalls-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GLCalls static landing website and SEO/GEO pages",
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.cjs -i src/tailwind.css -o assets/tailwind.min.css --minify && node scripts/build-dist.mjs",
+    "watch": "tailwindcss -c tailwind.config.cjs -i src/tailwind.css -o assets/tailwind.min.css --watch",
+    "seo:ping": "node scripts/ping-indexnow.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

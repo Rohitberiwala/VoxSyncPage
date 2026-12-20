@@ -1,12 +1,15 @@
-# VoxSyncPage
+# GLCalls Website
 
-Static web landing page and live demo showcase for **[GLCalls](https://www.glcalls.com)** — universal bidirectional real-time AI voice translation over standard PSTN phone networks.
+Static landing site and legal/discovery pages for **[GLCalls](https://glcalls.com/)** — real-time bidirectional AI voice translation over live PSTN phone calls across 33+ languages.
 
-## Repository Architecture
-Built as a high-performance static web application deployed on Vercel (`vercel.json`):
-- `index.html` — Main landing page & interactive demo interface.
-- `logs.html` — System telemetry and live call status logs.
-- `privacy.html` & `terms.html` — Legal and compliance pages.
-- `llms.txt` — Agent-optimized site overview and discovery.
-- `sitemap.xml` & `robots.txt` — SEO & indexing configuration.
-- `.well-known/` — Standards-compliant discovery files.
+## Structure
+- `index.html` — Primary landing page, interactive app preview, benchmarks, FAQ, and JSON-LD structured data.
+- `privacy.html` (`/privacy`) & `terms.html` (`/terms`) — Legal pages served with Vercel `cleanUrls: true`.
+- `logs.html` — Internal diagnostics viewer (`noindex, nofollow`).
+- `robots.txt`, `sitemap.xml`, `llms.txt`, `.well-known/security.txt` — Search, AI crawler, and security discovery files.
+- `package.json`, `tailwind.config.cjs`, `src/tailwind.css` — Tailwind CSS v3 build compiling `assets/tailwind.min.css`.
+
+## Build CSS
+```bash
+npm run build
+```
