@@ -5,24 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
     <title>Privacy Policy — GLCalls</title>
-    <meta name="description" content="Learn how GLCalls processes live call audio ephemerally in memory with zero call recording and minimal non-voice session metadata.">
+    <meta name="description" content="Learn how GLCalls (glcalls.com) handles live call audio with Zero Data Retention over TLS/WSS/SRTP: zero call recording, zero stored transcripts, and zero saved AI call summaries.">
     <link rel="canonical" href="https://glcalls.com/privacy">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://glcalls.com/privacy">
     <meta property="og:title" content="Privacy Policy — GLCalls">
-    <meta property="og:description" content="How GLCalls handles live voice translation streams with zero audio recording or persistent storage.">
+    <meta property="og:description" content="Zero Data Retention live voice translation: encrypted TLS/WSS/SRTP pass-through, zero audio recording, zero stored transcripts, and zero saved AI call summaries.">
     <meta property="og:site_name" content="GLCalls">
     <meta property="og:image" content="https://glcalls.com/assets/og-glcalls.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Privacy Policy — GLCalls">
-    <meta name="twitter:description" content="How GLCalls handles live voice translation streams with zero audio recording or persistent storage.">
+    <meta name="twitter:description" content="Zero Data Retention live voice translation: encrypted TLS/WSS/SRTP pass-through, zero audio recording, zero stored transcripts, and zero saved AI call summaries.">
     <meta name="twitter:image" content="https://glcalls.com/assets/og-glcalls.png">
     <meta name="theme-color" content="#0052FF">
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="https://glcalls.com/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://glcalls.com/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://glcalls.com/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
@@ -63,29 +63,31 @@
         <div class="container mx-auto max-w-4xl">
             <div class="mb-12">
                 <h1 class="text-4xl font-bold mb-4">Privacy Policy</h1>
-                <p class="text-sm text-muted">Last updated: September 27, 2026</p>
+                <p class="text-sm text-muted">Last updated: December 21, 2026</p>
             </div>
 
             <div class="space-y-8 text-sm leading-relaxed">
                 <section>
-                    <h2 class="text-2xl font-bold mb-4">1. Overview</h2>
-                    <p class="mb-4">GLCalls ("we", "us", "our") operates GLCalls, a real-time voice translation service. This Privacy Policy explains how we handle your data when you use our Service.</p>
-                    <p class="text-muted">We are committed to protecting your privacy and processing voice data with zero retention by design.</p>
+                    <h2 class="text-2xl font-bold mb-4">1. Overview &amp; Brand Identity</h2>
+                    <p class="mb-4">GLCalls ("we", "us", "our") operates GLCalls (<strong>https://glcalls.com</strong>), a real-time voice translation calling service built by Luvent Technologies. This Privacy Policy explains how we handle your data when you use our Service.</p>
+                    <p class="mb-4 text-muted"><strong>Brand Independence:</strong> GLCalls (glcalls.com) is an independent live phone-call translation platform and is not affiliated with Gcalls (Vietnam) or Omnibox.</p>
+                    <p class="text-muted">We are committed to protecting your privacy and processing voice data with Zero Data Retention (ZDR) by design.</p>
                 </section>
 
                 <section>
                     <h2 class="text-2xl font-bold mb-4">2. Zero-Retention Voice Processing</h2>
                     <h3 class="text-lg font-semibold mb-3">2.1 Real-Time Ephemeral Processing</h3>
-                    <p class="mb-4">GLCalls operates on a zero-retention architecture for voice data:</p>
+                    <p class="mb-4">GLCalls operates on a Zero Data Retention (ZDR) pass-through architecture for voice data over encrypted transport (TLS, WSS, and SRTP where supported by upstream telephony carriers):</p>
                     <ul class="list-disc pl-6 space-y-2 mb-4 text-muted">
-                        <li><strong>No audio storage:</strong> Voice data is processed in real-time memory buffers only and is never written to disk or persistent storage</li>
+                        <li><strong>Zero call audio recording:</strong> We do not record, archive, or retain any audio content from your calls on GLCalls servers</li>
+                        <li><strong>No audio storage:</strong> Voice data is processed in real-time volatile memory buffers only and is never written to disk or persistent storage</li>
                         <li><strong>Immediate deletion:</strong> Audio chunks are discarded immediately after translation and transmission</li>
-                        <li><strong>No call recording:</strong> We do not record, archive, or retain any audio content from your calls</li>
-                        <li><strong>Ephemeral transcripts:</strong> Text transcripts generated during translation exist only in volatile memory and are discarded when the call ends</li>
+                        <li><strong>Zero stored call transcripts:</strong> Text transcripts generated for live display exist only in volatile memory during the call and are discarded when the call ends</li>
+                        <li><strong>Zero saved AI call summaries:</strong> GLCalls does not generate or store persistent AI call summaries on its servers</li>
                     </ul>
 
-                    <h3 class="text-lg font-semibold mb-3">2.2 Infrastructure and Processing Partners</h3>
-                    <p class="mb-4">GLCalls transmits data through encrypted cloud telephony and real-time speech processing infrastructure partners as necessary to provide carrier connectivity, speech recognition, translation, and speech synthesis. Each infrastructure partner operates under zero-data-retention agreements for live audio streams and conforms to strict enterprise privacy standards.</p>
+                    <h3 class="text-lg font-semibold mb-3">2.2 Real-Time Pass-Through Infrastructure &amp; Subprocessors</h3>
+                    <p class="mb-4">During an active call, live audio streams pass through encrypted transport (TLS, WSS, and SRTP where supported by upstream carrier legs) to real-time telephony, speech recognition, neural translation, and voice synthesis subprocessors solely to translate active speech. GLCalls uses enterprise real-time processing configurations designed to prevent persistent call recording or model training on live call audio where supported by those subprocessors.</p>
                     <p class="mb-4">Processing categories include:</p>
                     <ul class="list-disc pl-6 space-y-2 mb-4 text-muted">
                         <li><strong>Telephony Carrier Infrastructure:</strong> PSTN call routing and encrypted media transport</li>
@@ -96,22 +98,22 @@
                 </section>
 
                 <section>
-                    <h2 class="text-2xl font-bold mb-4">3. Data We Collect</h2>
-                    <h3 class="text-lg font-semibold mb-3">3.1 Microphone Access</h3>
-                    <p class="mb-4 text-muted">The GLCalls mobile application requires microphone access to capture speech for real-time translation during calls. Audio is processed as part of the live translation pipeline and is not intentionally recorded by GLCalls as a call recording.</p>
+                    <h2 class="text-2xl font-bold mb-4">3. Data We Collect &amp; App Permissions</h2>
+                    <h3 class="text-lg font-semibold mb-3">3.1 Microphone &amp; Optional Contacts Access</h3>
+                    <p class="mb-4 text-muted">The GLCalls mobile application requests <strong>Microphone</strong> permission strictly to capture live speech during active calls you initiate inside GLCalls, and optional <strong>Contacts</strong> access only if you choose to select saved numbers to dial. GLCalls never records or taps standard cellular/SIM calls in the background. On GLCalls servers, live audio is pass-through only: zero call audio recording, zero stored call transcripts, and zero saved AI call summaries.</p>
 
-                    <h3 class="text-lg font-semibold mb-3">3.2 Technical Metadata (Non-Voice)</h3>
-                    <p class="mb-4">We collect minimal session metadata for billing, debugging, and service operation:</p>
+                    <h3 class="text-lg font-semibold mb-3">3.2 Standard Operational Call Metadata (Non-Voice)</h3>
+                    <p class="mb-4">Separate from live voice content (which is never retained), GLCalls processes standard operational call metadata required for telephony routing, fraud prevention, debugging, and billing:</p>
                     <ul class="list-disc pl-6 space-y-2 mb-4 text-muted">
                         <li>Call duration and timestamps</li>
                         <li>Source and destination language pairs</li>
                         <li>Geographic region (country-level only)</li>
-                        <li>Technical performance metrics (latency, packet loss)</li>
-                        <li>Error logs and diagnostic data (no voice content)</li>
+                        <li>Account and billing logs (e.g., email account identifier, credit/trial balance adjustments)</li>
+                        <li>Technical performance metrics (latency, packet loss) and non-voice error logs</li>
                     </ul>
 
-                    <h3 class="text-lg font-semibold mb-3">3.3 Caller Information</h3>
-                    <p class="mb-4 text-muted">Phone numbers are processed to establish and route calls through the telephony service. Phone numbers may also appear in operational logs. GLCalls does not currently maintain a database of user phone numbers, and active call information is held in application memory while required for call processing.</p>
+                    <h3 class="text-lg font-semibold mb-3">3.3 Phone Numbers &amp; Routing Metadata</h3>
+                    <p class="mb-4 text-muted">Destination and caller phone numbers are processed in real time to establish and route calls through upstream telephony carriers and to enforce anti-fraud limits. Where call history telemetry is stored on GLCalls servers for operational and billing purposes, phone numbers are masked rather than stored alongside raw audio, transcripts, or AI call summaries.</p>
                 </section>
 
                 <section>
@@ -137,7 +139,7 @@
                     <p class="text-muted">To exercise these rights, contact us at rohit@glcalls.com</p>
 
                     <h3 class="text-lg font-semibold mb-3">4.3 Data Retention</h3>
-                    <p class="mb-4 text-muted">Session and operational metadata may be logged for operational, troubleshooting, security, and performance purposes. Retention of server logs depends on the applicable server and infrastructure configuration. Voice data and transcripts are never retained.</p>
+                    <p class="mb-4 text-muted">Standard operational call metadata (masked phone numbers, timestamps, call duration, language pairs, and account/billing logs) is retained only as needed for telephony routing, fraud prevention, billing, security, and legal obligations. On GLCalls servers, call audio recordings, call transcripts, and AI call summaries are never retained because they are never stored.</p>
                 </section>
 
                 <section>
@@ -150,7 +152,7 @@
                     <h2 class="text-2xl font-bold mb-4">6. Security Measures</h2>
                     <p class="mb-4">We implement industry-standard security measures to protect your data:</p>
                     <ul class="list-disc pl-6 space-y-2 mb-4 text-muted">
-                        <li>GLCalls uses encrypted network connections, including HTTPS and secure WebSocket (WSS) connections. Audio transmission between carrier bridges and traditional phone networks follows standard telephony protocols.</li>
+                        <li>GLCalls uses encrypted network transport, including HTTPS/TLS and secure WebSocket (WSS) connections for app audio and control, alongside SRTP where supported by upstream carrier legs. Audio handoff to traditional PSTN telephone networks follows standard carrier telephony protocols.</li>
                         <li>Access controls and authentication for service infrastructure</li>
                         <li>Regular security audits and vulnerability assessments</li>
                     </ul>
@@ -187,7 +189,7 @@
 
     <footer class="border-t border-subtle py-8 px-6 mt-16">
         <div class="container mx-auto max-w-4xl text-center text-sm text-muted">
-            <p>&copy; 2026 GLCalls. All rights reserved.</p>
+            <p>&copy; 2026 GLCalls (glcalls.com) — Independent Real-Time Phone Call Translation Platform.</p>
             <div class="mt-4 flex flex-wrap justify-center gap-6">
                 <a href="/" class="hover:text-foreground transition-colors">Home</a>
                 <a href="/languages" class="hover:text-foreground transition-colors">Languages</a>

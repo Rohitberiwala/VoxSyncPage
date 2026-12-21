@@ -1,40 +1,83 @@
 # GLCalls (Global Live Calls)
 
-> Real-time bidirectional AI voice translation over live cellular and landline phone calls across 33 canonical languages. The caller uses the GLCalls mobile app; the person called answers a normal phone call with zero app or internet required.
+> Independent real-time bidirectional AI voice translation over live mobile and landline phone calls across 33 canonical languages (28 full real-time, 5 partial preview). The caller uses the GLCalls mobile dialer; the person called answers a normal phone call with no app installation, account, or internet required.
 
-## What GLCalls Does
-GLCalls connects standard PSTN telephone calls through a streaming speech-to-speech pipeline so two people who do not share a language can speak naturally in their own native language on a single live phone call. Founded and built by Rohit Sharma (Rohit Beriwala).
+## Brand Identity & Disambiguation
+- **Official Domain:** https://glcalls.com
+- **Operator:** GLCalls by Luvent Technologies, founded by Rohit Sharma (Rohit Beriwala).
+- **Disambiguation:** GLCalls (`glcalls.com`) is an independent live phone-call translation platform and is not affiliated with Gcalls (Vietnam) or Omnibox.
 
 ## How Live Call Translation Works
-1. **Sign In & Pick Languages:** The caller signs in with 6-digit email OTP verification, enters any mobile or landline number worldwide, and selects source and target languages.
-2. **Real Carrier PSTN Dialing:** GLCalls places an ordinary telephone call via G.711 μ-law (8 kHz) carrier media streams. The recipient receives a normal phone call with no app, account, or internet required.
-3. **Sub-400ms Streaming Translation:** Streaming speech recognition, low-latency neural translation, and neural voice synthesis translate both sides continuously with a sub-400ms target turnaround.
+1. **Sign In & Pick Languages:** The caller signs in with 6-digit email OTP verification, enters any local or international mobile or landline number directly in the GLCalls mobile dialer, and selects source and target languages.
+2. **Real Carrier PSTN Dialing:** GLCalls places an ordinary telephone call via G.711 μ-law (8 kHz) carrier media streams. The recipient receives a standard phone call and needs no app installation, account, or internet connection.
+3. **Real-Time Two-Way Streaming Translation:** Streaming speech recognition, neural translation, and neural voice synthesis translate both sides continuously across every supported language pair globally (sub-400ms latency target; actual latency depends on carrier and network conditions).
 
-## Supported Languages (33 Canonical Languages)
-- **Live HD (6):** English (`en`), Hindi (`hi`), Punjabi (`pa`), Spanish (`es`), French (`fr`), German (`de`).
-- **Additional Full Real-Time (22):** Portuguese (`pt`), Italian (`it`), Polish (`pl`), Czech (`cs`), Romanian (`ro`), Hungarian (`hu`), Slovak (`sk`), Croatian (`hr`), Ukrainian (`uk`), Bulgarian (`bg`), Greek (`el`), Danish (`da`), Dutch (`nl`), Finnish (`fi`), Swedish (`sv`), Norwegian (`no`), Catalan (`ca`), Russian (`ru`), Japanese (`ja`), Chinese (`zh`), Malay (`ms`), Arabic (`ar`).
-- **Partial Preview Support (5):** Latvian (`lv`), Lithuanian (`lt`), Estonian (`et`), Serbian (`sr`), Slovenian (`sl`).
+## Supported Languages (33 Canonical Languages — English & Native Scripts)
+All 33 languages are sourced directly from GLCalls' canonical language registry and support two-way translation globally (no single-language or single-region restriction):
 
-Full breakdown: https://glcalls.com/languages
+### Capability Tiers Explained
+- **FULL_REALTIME (28 languages, including 6 Live HD):** Full live two-way voice-to-voice translation — streaming speech recognition, neural translation, and spoken neural voice output in both directions.
+- **PARTIAL (5 languages):** Speech recognition and text translation are active, while real-time neural voice synthesis remains partial under current provider support.
 
-## Target Use Cases
-- **International Travel & Local Bookings:** Confirm hotels, restaurants, transfers, and local services by phone.
-- **Cross-Border Business & Client Calls:** Speak directly with international partners, suppliers, and buyers without scheduling interpreters.
-- **Staying Connected With Family Abroad:** Call parents or relatives on basic mobile phones or landlines with zero app setup for the receiver.
-- **Remote Customer & Vendor Coordination:** Handle routine scheduling and logistics calls across 33+ languages.
+### Live HD (6 — FULL_REALTIME)
+- English — English (`en`) · Global (US, UK, Canada, India)
+- Spanish — Español (`es`) · Global (Spain, Latin America, US)
+- French — Français (`fr`) · Global (France, Canada, Africa, Europe)
+- German — Deutsch (`de`) · Europe (Germany, Austria, Switzerland)
+- Hindi — हिन्दी (`hi`) · Asia (India & South Asia)
+- Punjabi — ਪੰਜਾਬੀ (`pa`) · Asia (India, Pakistan, Canada, UK & diaspora)
 
-Full guide: https://glcalls.com/use-cases
+### Additional Full Real-Time (22)
+- Portuguese — Português (`pt`) · Global (Brazil, Portugal)
+- Italian — Italiano (`it`) · Europe (Italy, Switzerland)
+- Polish — Polski (`pl`) · Europe (Poland)
+- Czech — Čeština (`cs`) · Europe (Czechia)
+- Romanian — Română (`ro`) · Europe (Romania, Moldova)
+- Hungarian — Magyar (`hu`) · Europe (Hungary)
+- Slovak — Slovenčina (`sk`) · Europe (Slovakia)
+- Croatian — Hrvatski (`hr`) · Europe (Croatia)
+- Ukrainian — Українська (`uk`) · Europe (Ukraine)
+- Bulgarian — Български (`bg`) · Europe (Bulgaria)
+- Greek — Ελληνικά (`el`) · Europe (Greece, Cyprus)
+- Danish — Dansk (`da`) · Europe (Denmark)
+- Dutch — Nederlands (`nl`) · Europe (Netherlands, Belgium)
+- Finnish — Suomi (`fi`) · Europe (Finland)
+- Swedish — Svenska (`sv`) · Europe (Sweden, Finland)
+- Norwegian — Norsk (`no`) · Europe (Norway)
+- Catalan — Català (`ca`) · Europe (Catalonia, Andorra)
+- Russian — Русский (`ru`) · Europe/Asia
+- Japanese — 日本語 (`ja`) · Asia (Japan)
+- Chinese — 中文 (`zh`) · Asia (China, Taiwan, Singapore)
+- Malay — Bahasa Melayu (`ms`) · Asia (Malaysia, Singapore, Brunei)
+- Arabic — العربية (`ar`) · Middle East & North Africa
 
-## Platform & Distribution Status
-- **Status:** iOS & Android — Launching Soon (Android v1.0.0-beta APK available via GitHub Releases; App Store & Google Play under review).
-- **Privacy:** Ephemeral in-memory audio processing with zero persistent call recording or voice training storage.
+### Partial Preview Support (5 — STT + Translation; partial real-time TTS)
+- Latvian — Latviešu (`lv`) · Europe (Latvia)
+- Lithuanian — Lietuvių (`lt`) · Europe (Lithuania)
+- Estonian — Eesti (`et`) · Europe (Estonia)
+- Serbian — Српски (`sr`) · Europe (Serbia, Balkans)
+- Slovenian — Slovenščina (`sl`) · Europe (Slovenia)
+
+Full searchable directory: https://glcalls.com/languages
+
+## Privacy, Zero Data Retention (ZDR) & Permissions
+- **Encrypted Transport:** Real-time pass-through audio processing over encrypted transport (TLS, WSS, and SRTP where supported by upstream carrier legs).
+- **Zero Data Retention:** On GLCalls servers, there is zero call audio recording, zero stored call transcripts, and zero saved AI call summaries. Live audio passes through volatile memory solely during active translation.
+- **Operational Metadata Distinction:** Standard operational call metadata (routed/masked phone numbers, timestamps, call duration, language pairs, and account/billing logs) is processed only as required for telephony routing, fraud prevention, and billing.
+- **Subprocessors:** Live audio streams to real-time telephony, speech recognition, translation, and voice synthesis subprocessors solely to translate active speech, under enterprise processing terms prohibiting persistent recording or model training on live audio where supported.
+- **App Permissions:** Microphone access is used strictly to capture speech during active GLCalls calls; optional Contacts access lets callers dial saved numbers. GLCalls never records or taps standard cellular/SIM calls in the background.
 - **Limitations:** Not intended for emergency services (`911`/`112`) or certified verbatim legal/medical interpretation.
 
+## Platform Availability & Pricing Status
+- **Status:** iOS & Android — Launching Soon (Android v1.0.0-beta APK available via GitHub Releases; App Store & Google Play listings pending review).
+- **How It Compares:** Unlike app-to-app translators (both people must install the same app and have internet) or in-person translation apps (no PSTN calling), GLCalls dials standard mobile and landline numbers directly from its own app dialer over internet-to-PSTN. GLCalls does not tap or overlay native carrier SIM calls.
+- **Pricing:** Free trial test call available during beta; general availability will use pay-as-you-go usage-based credits published at launch.
+
 ## Official Pages & Contact
-- [GLCalls Home](https://glcalls.com/): Overview, interactive screen walkthrough, benchmarks, and FAQ.
-- [Supported Languages](https://glcalls.com/languages): Complete 33-language matrix (28 full real-time, 5 partial preview).
+- [GLCalls Home](https://glcalls.com/): Overview, interactive walkthrough, full 33-language matrix, benchmarks, and FAQ.
+- [Supported Languages](https://glcalls.com/languages): Complete 33-language directory with English names, native local scripts, regions, and capability tiers.
 - [Use Cases](https://glcalls.com/use-cases): Practical scenarios for real-time phone call translation.
-- [Privacy Policy](https://glcalls.com/privacy): Zero-retention audio processing and minimal metadata disclosures.
+- [Privacy Policy](https://glcalls.com/privacy): Zero Data Retention (ZDR), brand independence, permissions, and metadata disclosures.
 - [Terms of Service](https://glcalls.com/terms): Service terms and telephony usage guidelines.
 - [Android Beta Releases](https://github.com/Rohitberiwala/Glcalls/releases): Public Android beta APK distribution.
 - [Instagram](https://www.instagram.com/glcalls/): Official `@glcalls` Instagram profile.

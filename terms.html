@@ -63,7 +63,7 @@
         <div class="container mx-auto max-w-4xl">
             <div class="mb-12">
                 <h1 class="text-4xl font-bold mb-4">Terms of Service</h1>
-                <p class="text-sm text-muted">Last updated: September 27, 2026</p>
+                <p class="text-sm text-muted">Last updated: December 21, 2026</p>
             </div>
 
             <div class="space-y-8 text-sm leading-relaxed">
@@ -98,22 +98,21 @@
                 </section>
 
                 <section>
-                    <h2 class="text-2xl font-bold mb-4">4. Audio Data Handling</h2>
-                    <h3 class="text-lg font-semibold mb-3">4.1 Ephemeral Processing</h3>
-                    <p class="mb-4">GLCalls processes audio data in memory only. We do not persistently store, record, or retain voice data by default:</p>
+                    <h2 class="text-2xl font-bold mb-4">4. Audio Data Handling &amp; Zero Data Retention</h2>
+                    <h3 class="text-lg font-semibold mb-3">4.1 Real-Time Pass-Through Processing</h3>
+                    <p class="mb-4">GLCalls servers operate strictly as a real-time pass-through translation pipeline over encrypted transport (TLS, WSS, and SRTP where supported by upstream carrier legs). GLCalls servers perform zero call audio recording, store zero call transcripts, and generate or save zero AI call summaries:</p>
                     <ul class="list-disc pl-6 space-y-2 mb-4 text-muted">
-                        <li>Audio streams are processed in real-time and discarded immediately after transmission</li>
-                        <li>Transcripts generated during translation are ephemeral and not stored beyond session duration</li>
-                        <li>Session metadata (call duration, language pairs, timestamps) may be retained for billing and operational purposes</li>
+                        <li>Live audio streams are processed solely in volatile memory to translate active speech and discarded immediately after transmission</li>
+                        <li>Live display captions/transcripts are ephemeral and are never stored on GLCalls servers after the call ends</li>
+                        <li>Standard operational call metadata (routed/masked phone numbers, timestamps, call duration, language pairs, and account/billing logs) is processed as required for telephony routing, fraud prevention, and billing</li>
                     </ul>
 
-                    <h3 class="text-lg font-semibold mb-3">4.2 Call Recording</h3>
-                    <p class="mb-4 text-muted">If you enable call recording (opt-in feature), you are solely responsible for:</p>
+                    <h3 class="text-lg font-semibold mb-3">4.2 No Server-Side Recording &amp; Participant Consent</h3>
+                    <p class="mb-4 text-muted">GLCalls does not offer or perform server-side call recording. You remain solely responsible for complying with local telecommunications and consent laws before placing a translated call:</p>
                     <ul class="list-disc pl-6 space-y-2 mb-4 text-muted">
-                        <li>Obtaining explicit consent from all call participants in accordance with applicable laws</li>
-                        <li>Complying with two-party consent laws where required</li>
-                        <li>Ensuring proper notification and disclosure to all parties</li>
-                        <li>Managing and securing recorded data in compliance with data protection regulations</li>
+                        <li>Obtaining any required consent from call participants under applicable one-party or all-party consent laws</li>
+                        <li>Informing the other party when live AI voice translation is active where required by local law</li>
+                        <li>Complying with applicable data protection regulations for any information you independently choose to note or share</li>
                     </ul>
                 </section>
 
@@ -215,7 +214,7 @@
 
     <footer class="py-8 px-6 border-t border-subtle">
         <div class="container mx-auto text-center text-xs text-muted">
-            <p>© 2026 GLCalls. All rights reserved.</p>
+            <p>© 2026 GLCalls (glcalls.com) — Independent Real-Time Phone Call Translation Platform.</p>
             <div class="mt-3 flex flex-wrap justify-center gap-5 text-sm">
                 <a href="/" class="hover:text-foreground transition-colors">Home</a>
                 <a href="/languages" class="hover:text-foreground transition-colors">Languages</a>

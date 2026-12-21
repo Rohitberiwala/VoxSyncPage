@@ -34,9 +34,9 @@
 
     <!-- Favicon & PWA Metadata -->
     <meta name="theme-color" content="#0052FF">
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="https://glcalls.com/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://glcalls.com/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://glcalls.com/apple-touch-icon.png">
 
     <!-- Fonts & Compiled Styles -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,6 +54,7 @@
           "@id": "https://glcalls.com/#organization",
           "name": "GLCalls",
           "alternateName": "GLCalls by Luvent Technologies",
+          "disambiguatingDescription": "GLCalls (glcalls.com) is an independent live phone-call translation platform and is not affiliated with Gcalls (Vietnam) or Omnibox.",
           "url": "https://glcalls.com/",
           "logo": {
             "@type": "ImageObject",
@@ -120,7 +121,43 @@
           "applicationCategory": "CommunicationApplication",
           "operatingSystem": "Android, iOS",
           "url": "https://glcalls.com/",
+          "disambiguatingDescription": "GLCalls (glcalls.com) is an independent live phone-call translation platform and is not affiliated with Gcalls (Vietnam) or Omnibox.",
           "image": "https://glcalls.com/assets/og-glcalls.png",
+          "inLanguage": [
+            { "@type": "Language", "name": "English", "alternateName": "English" },
+            { "@type": "Language", "name": "Spanish", "alternateName": "Español" },
+            { "@type": "Language", "name": "French", "alternateName": "Français" },
+            { "@type": "Language", "name": "Portuguese", "alternateName": "Português" },
+            { "@type": "Language", "name": "Hindi", "alternateName": "हिन्दी" },
+            { "@type": "Language", "name": "Punjabi", "alternateName": "ਪੰਜਾਬੀ" },
+            { "@type": "Language", "name": "Japanese", "alternateName": "日本語" },
+            { "@type": "Language", "name": "Chinese", "alternateName": "中文" },
+            { "@type": "Language", "name": "Malay", "alternateName": "Bahasa Melayu" },
+            { "@type": "Language", "name": "Arabic", "alternateName": "العربية" },
+            { "@type": "Language", "name": "German", "alternateName": "Deutsch" },
+            { "@type": "Language", "name": "Italian", "alternateName": "Italiano" },
+            { "@type": "Language", "name": "Polish", "alternateName": "Polski" },
+            { "@type": "Language", "name": "Czech", "alternateName": "Čeština" },
+            { "@type": "Language", "name": "Romanian", "alternateName": "Română" },
+            { "@type": "Language", "name": "Hungarian", "alternateName": "Magyar" },
+            { "@type": "Language", "name": "Slovak", "alternateName": "Slovenčina" },
+            { "@type": "Language", "name": "Croatian", "alternateName": "Hrvatski" },
+            { "@type": "Language", "name": "Ukrainian", "alternateName": "Українська" },
+            { "@type": "Language", "name": "Bulgarian", "alternateName": "Български" },
+            { "@type": "Language", "name": "Greek", "alternateName": "Ελληνικά" },
+            { "@type": "Language", "name": "Danish", "alternateName": "Dansk" },
+            { "@type": "Language", "name": "Dutch", "alternateName": "Nederlands" },
+            { "@type": "Language", "name": "Finnish", "alternateName": "Suomi" },
+            { "@type": "Language", "name": "Swedish", "alternateName": "Svenska" },
+            { "@type": "Language", "name": "Norwegian", "alternateName": "Norsk" },
+            { "@type": "Language", "name": "Catalan", "alternateName": "Català" },
+            { "@type": "Language", "name": "Russian", "alternateName": "Русский" },
+            { "@type": "Language", "name": "Latvian", "alternateName": "Latviešu" },
+            { "@type": "Language", "name": "Lithuanian", "alternateName": "Lietuvių" },
+            { "@type": "Language", "name": "Estonian", "alternateName": "Eesti" },
+            { "@type": "Language", "name": "Serbian", "alternateName": "Српски" },
+            { "@type": "Language", "name": "Slovenian", "alternateName": "Slovenščina" }
+          ],
           "screenshot": [
             "https://glcalls.com/assets/screens/dialpad.webp",
             "https://glcalls.com/assets/screens/active-call.webp"
@@ -144,7 +181,7 @@
             "Sub-400ms glass-to-glass translation turnaround target",
             "33+ live languages with direct neural and English-pivot routing",
             "Carrier-grade PSTN streaming via G.711 μ-law 8kHz audio",
-            "Zero persistent voice recording (ephemeral in-memory processing)"
+            "Zero Data Retention: zero call audio recording, zero stored call transcripts, and zero saved AI call summaries (TLS/WSS/SRTP pass-through)"
           ]
         },
         {
@@ -164,7 +201,7 @@
               "name": "Does the person I call need to install an app or have internet?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No. The person receiving your call answers an ordinary cellular or landline phone call over standard carrier networks. They do not need the GLCalls app, an account, or an internet connection."
+                "text": "No. Callers dial normal local or international mobile and landline phone numbers directly from the GLCalls mobile dialer; the person answering receives a standard phone call over carrier networks and needs no app installation, account, or internet connection."
               }
             },
             {
@@ -172,23 +209,39 @@
               "name": "How many languages does GLCalls support?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "GLCalls supports 33 canonical languages across Live HD, full real-time, and preview tiers — including English, Hindi, Punjabi, Spanish, French, German, Italian, Portuguese, Dutch, Polish, Ukrainian, Russian, Greek, Arabic, Japanese, Chinese, and Malay."
+                "text": "GLCalls supports 33 canonical languages globally: 28 FULL_REALTIME languages (including 6 Live HD) with full live two-way voice-to-voice translation, and 5 PARTIAL languages where speech recognition and text translation are active while real-time voice synthesis remains partial. English and native scripts: English (English), Spanish (Español), French (Français), Portuguese (Português), Hindi (हिन्दी), Punjabi (ਪੰਜਾਬੀ), Japanese (日本語), Chinese (中文), Malay (Bahasa Melayu), Arabic (العربية), German (Deutsch), Italian (Italiano), Polish (Polski), Czech (Čeština), Romanian (Română), Hungarian (Magyar), Slovak (Slovenčina), Croatian (Hrvatski), Ukrainian (Українська), Bulgarian (Български), Greek (Ελληνικά), Danish (Dansk), Dutch (Nederlands), Finnish (Suomi), Swedish (Svenska), Norwegian (Norsk), Catalan (Català), Russian (Русский), Latvian (Latviešu), Lithuanian (Lietuvių), Estonian (Eesti), Serbian (Српски), and Slovenian (Slovenščina)."
               }
             },
             {
               "@type": "Question",
-              "name": "When will GLCalls be available on iOS and Android?",
+              "name": "When will GLCalls be available on iOS and Android, and how does pricing work?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "GLCalls is launching soon on iOS and Android, with both App Store and Google Play store submissions in review. You can install the public Android v1.0.0-beta APK directly from GitHub Releases today."
+                "text": "GLCalls is launching soon on iOS and Android, with App Store and Google Play listings pending review. You can try the public Android v1.0.0-beta APK from GitHub Releases today with a free beta trial test call; general availability will use usage-based calling credits published at launch."
               }
             },
             {
               "@type": "Question",
-              "name": "Does GLCalls record my phone calls or store voice audio?",
+              "name": "Does GLCalls record my phone calls or store voice audio, transcripts, or summaries?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No. Live audio streams exist ephemerally in volatile memory only during translation and are discarded immediately afterward. GLCalls does not record calls or retain voice audio to disk."
+                "text": "No. GLCalls servers perform zero call audio recording, store zero call transcripts, and generate or save zero AI call summaries. Live audio passes through encrypted transport (TLS, WSS, and SRTP where supported by upstream carriers) solely for active translation, separate from standard operational call metadata (masked phone numbers, timestamps, duration, and account/billing logs) needed for routing, fraud prevention, and billing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What permissions does the GLCalls mobile app request?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "GLCalls requests Microphone access strictly to capture speech during active translated calls placed in the app, and optional Contacts access only to help dial saved numbers. GLCalls never records or taps standard cellular/SIM calls in the background."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is GLCalls affiliated with Gcalls (Vietnam) or Omnibox?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. GLCalls (glcalls.com) is an independent live phone-call translation platform and is not affiliated with Gcalls (Vietnam) or Omnibox."
               }
             }
           ]
@@ -418,7 +471,7 @@
                 </div>
                 <h2 id="how-heading" class="text-3xl md:text-4xl font-bold tracking-tight text-[#092634]">How GLCalls Works</h2>
                 <p class="text-base text-[#0D4C3C] max-w-2xl mx-auto mt-3">
-                    Place normal international or local phone calls while GLCalls translates both voices in real time.
+                    GLCalls lets you dial any regular mobile or landline number from the GLCalls app over internet-to-PSTN carrier routing, while both sides speak naturally in their own language. The person answering gets an ordinary phone call and needs zero app or account.
                 </p>
             </div>
 
@@ -457,8 +510,8 @@
                     PRODUCT WALKTHROUGH
                 </div>
                 <h2 id="preview-heading" class="text-4xl md:text-5xl font-bold tracking-tight text-[#092634]">Inside the GLCalls Experience</h2>
-                <p class="text-lg text-[#0D4C3C] max-w-2xl mx-auto mt-3">
-                    Zero setup for the person you call. Complete control over languages, routing, and neural voice synthesis.
+                <p class="text-base md:text-lg text-[#0D4C3C] max-w-2xl mx-auto mt-3">
+                    Everything runs inside the dedicated GLCalls mobile dialer: choose your language pair, dial any standard phone number worldwide, view live subtitles during the call, and manage audio routing with no setup required for the person you call.
                 </p>
             </div>
 
@@ -584,49 +637,66 @@
     <section class="py-20 px-6 bg-[#F4F1EB] border-t border-[#EFE9D7]">
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold mb-3 tracking-tight" style="color: #092634;">Engineered for Real-World Scenarios</h2>
-                <p style="color: #0D4C3C;">Production telephony infrastructure for critical communications</p>
+                <h2 class="text-3xl font-bold mb-3 tracking-tight" style="color: #092634;">Who GLCalls Is Built For &amp; How It Compares</h2>
+                <p class="text-sm sm:text-base max-w-3xl mx-auto" style="color: #0D4C3C;">GLCalls is built for NRIs and expats calling family abroad, travelers reaching local hotels or hospitals, cross-border small businesses, and global customer support. It places calls via its own internet-to-PSTN dialer rather than tapping or overlaying native carrier SIM calls.</p>
             </div>
 
-            <div class="grid md:grid-cols-3 gap-6">
-                <!-- Card 1: Cross-Border Business -->
-                <div class="bg-white border rounded-lg p-8 hover:shadow-md transition-shadow" style="border-color: #EFE9D7;">
-                    <div class="w-12 h-12 rounded-md flex items-center justify-center mb-6" style="background-color: #092634;">
-                        <svg aria-hidden="true" class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-lg font-bold mb-3" style="color: #092634;">Cross-Border Business & Trade</h3>
-                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">
-                        Close international deals and coordinate with overseas suppliers directly over regular phone lines. No translators needed.
-                    </p>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+                <div class="bg-white border rounded-lg p-5" style="border-color: #EFE9D7;">
+                    <h3 class="text-sm font-bold mb-1.5" style="color: #092634;">Family Calls Abroad</h3>
+                    <p class="text-xs leading-relaxed" style="color: #0D4C3C;">NRIs and expats calling parents or relatives on standard mobile or landline phones with zero app setup for the receiver.</p>
                 </div>
+                <div class="bg-white border rounded-lg p-5" style="border-color: #EFE9D7;">
+                    <h3 class="text-sm font-bold mb-1.5" style="color: #092634;">Travel &amp; Local Services</h3>
+                    <p class="text-xs leading-relaxed" style="color: #0D4C3C;">Travelers calling local hotels, taxis, clinics, or hospitals abroad in the local language directly from their phone.</p>
+                </div>
+                <div class="bg-white border rounded-lg p-5" style="border-color: #EFE9D7;">
+                    <h3 class="text-sm font-bold mb-1.5" style="color: #092634;">Cross-Border Business</h3>
+                    <p class="text-xs leading-relaxed" style="color: #0D4C3C;">Small businesses, traders, and logistics teams coordinating with overseas suppliers, carriers, and buyers over normal phone lines.</p>
+                </div>
+                <div class="bg-white border rounded-lg p-5" style="border-color: #EFE9D7;">
+                    <h3 class="text-sm font-bold mb-1.5" style="color: #092634;">Global Customer Support</h3>
+                    <p class="text-xs leading-relaxed" style="color: #0D4C3C;">Support and operations teams handling live outbound phone calls across 33 languages without scheduling interpreters.</p>
+                </div>
+            </div>
 
-                <!-- Card 2: Families & Elderly -->
-                <div class="bg-white border rounded-lg p-8 hover:shadow-md transition-shadow" style="border-color: #EFE9D7;">
-                    <div class="w-12 h-12 rounded-md flex items-center justify-center mb-6" style="background-color: #092634;">
-                        <svg aria-hidden="true" class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-lg font-bold mb-3" style="color: #092634;">Families & Elderly Relatives</h3>
-                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">
-                        Zero-app required for the receiver. Call elderly parents or relatives abroad on their standard cellular numbers without teaching them any app.
-                    </p>
-                </div>
-
-                <!-- Card 3: Travel & Immigration -->
-                <div class="bg-white border rounded-lg p-8 hover:shadow-md transition-shadow" style="border-color: #EFE9D7;">
-                    <div class="w-12 h-12 rounded-md flex items-center justify-center mb-6" style="background-color: #092634;">
-                        <svg aria-hidden="true" class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-lg font-bold mb-3" style="color: #092634;">Travel, Immigration & Logistics</h3>
-                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">
-                        Dial local government offices, airlines, dispatchers, or roadside services worldwide with zero language barriers.
-                    </p>
-                </div>
+            <div class="bg-white border rounded-xl overflow-x-auto" style="border-color: #EFE9D7;">
+                <table class="w-full text-left text-xs sm:text-sm min-w-[560px]">
+                    <thead class="border-b bg-[#F4F1EB]/70" style="border-color: #EFE9D7; color: #092634;">
+                        <tr>
+                            <th class="px-4 py-3 font-bold">Capability</th>
+                            <th class="px-4 py-3 font-bold text-[#0052FF]">GLCalls</th>
+                            <th class="px-4 py-3 font-bold">App-to-App Translators</th>
+                            <th class="px-4 py-3 font-bold">In-Person Translate Apps</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-[#EFE9D7]" style="color: #0D4C3C;">
+                        <tr>
+                            <td class="px-4 py-3 font-semibold" style="color: #092634;">Dial normal mobile &amp; landline numbers</td>
+                            <td class="px-4 py-3 font-semibold text-emerald-700">Yes (internet-to-PSTN dialer)</td>
+                            <td class="px-4 py-3">No</td>
+                            <td class="px-4 py-3">No</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 font-semibold" style="color: #092634;">Receiver needs app, account, or internet</td>
+                            <td class="px-4 py-3 font-semibold text-emerald-700">No — answers normal call</td>
+                            <td class="px-4 py-3">Yes — both need same app &amp; data</td>
+                            <td class="px-4 py-3">Not for phone calls</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 font-semibold" style="color: #092634;">Taps or overlays native SIM calls</td>
+                            <td class="px-4 py-3">No — uses dedicated GLCalls dialer</td>
+                            <td class="px-4 py-3">No</td>
+                            <td class="px-4 py-3">No</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 font-semibold" style="color: #092634;">Server-side call recording &amp; summaries</td>
+                            <td class="px-4 py-3 font-semibold text-emerald-700">Zero (ZDR pass-through)</td>
+                            <td class="px-4 py-3">Varies by provider</td>
+                            <td class="px-4 py-3">Often saves history</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
         </div>
     </section>
@@ -634,104 +704,67 @@
     <!-- SECTION 5: Global Language Matrix -->
     <section id="languages" class="py-20 px-6 border-t border-[#EFE9D7]" style="background-color: #EFE9D7;">
         <div class="container mx-auto max-w-6xl">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold mb-3 tracking-tight" style="color: #092634;">33+ Live Languages</h2>
-                <p style="color: #0D4C3C;">Direct neural translation and high-speed English-pivot streaming</p>
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-bold mb-3 tracking-tight" style="color: #092634;">All 33 Supported Live Languages</h2>
+                <p class="max-w-3xl mx-auto text-sm sm:text-base" style="color: #0D4C3C;">GLCalls supports 33 canonical languages globally: 28 <strong>FULL_REALTIME</strong> languages (including 6 Live HD) deliver full live two-way voice-to-voice translation, while 5 <strong>PARTIAL</strong> languages support speech recognition and translation with partial real-time voice synthesis.</p>
             </div>
 
-            <!-- Filter Badges -->
-            <div class="flex flex-wrap gap-3 justify-center mb-8">
-                <span class="px-4 py-2 text-white rounded-full text-sm font-medium" style="background-color: #092634;">
-                    Direct Neural Corridors
-                </span>
-                <span class="px-4 py-2 bg-white border rounded-full text-sm font-medium" style="border-color: #EFE9D7; color: #0D4C3C;">
-                    High-Speed English-Pivot
-                </span>
-            </div>
-
-            <!-- Language Grid -->
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-                <!-- Indian Languages -->
-                <div class="bg-white border rounded-lg p-4 hover:shadow-md transition-shadow" style="border-color: #EFE9D7;">
-                    <div class="text-2xl mb-2">🇮🇳</div>
-                    <div class="text-sm font-semibold mb-1" style="color: #092634;">ਪੰਜਾਬੀ</div>
-                    <div class="text-xs" style="color: #0D4C3C;">Punjabi</div>
+            <!-- Client-Side Search & Region Filter (all 33 cards remain in static HTML DOM) -->
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-8">
+                <div class="flex flex-wrap gap-2 justify-center" role="group" aria-label="Filter languages by region">
+                    <button type="button" data-home-region="all" class="home-lang-filter px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#092634] text-white border border-[#092634] transition-colors">All (33)</button>
+                    <button type="button" data-home-region="Global" class="home-lang-filter px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-[#0D4C3C] border border-[#EFE9D7] hover:border-[#0052FF] transition-colors">Global (4)</button>
+                    <button type="button" data-home-region="Asia" class="home-lang-filter px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-[#0D4C3C] border border-[#EFE9D7] hover:border-[#0052FF] transition-colors">Asia (5)</button>
+                    <button type="button" data-home-region="Middle East" class="home-lang-filter px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-[#0D4C3C] border border-[#EFE9D7] hover:border-[#0052FF] transition-colors">Middle East (1)</button>
+                    <button type="button" data-home-region="Europe" class="home-lang-filter px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-[#0D4C3C] border border-[#EFE9D7] hover:border-[#0052FF] transition-colors">Europe &amp; Eurasia (23)</button>
                 </div>
-
-                <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇮🇳</div>
-                    <div class="text-sm font-semibold mb-1">हिन्दी</div>
-                    <div class="text-xs text-muted">Hindi</div>
-                </div>
-
-                <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇮🇹</div>
-                    <div class="text-sm font-semibold mb-1">Italiano</div>
-                    <div class="text-xs text-muted">Italian</div>
-                </div>
-
-                <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇵🇹</div>
-                    <div class="text-sm font-semibold mb-1">Português</div>
-                    <div class="text-xs text-muted">Portuguese</div>
-                </div>
-
-                <!-- English -->
-                <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇬🇧</div>
-                    <div class="text-sm font-semibold mb-1">English</div>
-                    <div class="text-xs text-muted">US/UK</div>
-                </div>
-
-                <!-- European Languages -->
-                <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇪🇸</div>
-                    <div class="text-sm font-semibold mb-1">Español</div>
-                    <div class="text-xs text-muted">Spanish</div>
-                </div>
-
-                <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇩🇪</div>
-                    <div class="text-sm font-semibold mb-1">Deutsch</div>
-                    <div class="text-xs text-muted">German</div>
-                </div>
-
-                <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇫🇷</div>
-                    <div class="text-sm font-semibold mb-1">Français</div>
-                    <div class="text-xs text-muted">French</div>
-                </div>
-
-                <!-- Middle East & Asia -->
-                <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇦🇪</div>
-                    <div class="text-sm font-semibold mb-1">العربية</div>
-                    <div class="text-xs text-muted">Arabic</div>
-                </div>
-
-                <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇨🇳</div>
-                    <div class="text-sm font-semibold mb-1">中文</div>
-                    <div class="text-xs text-muted">Mandarin</div>
-                </div>
-
-                <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇯🇵</div>
-                    <div class="text-sm font-semibold mb-1">日本語</div>
-                    <div class="text-xs text-muted">Japanese</div>
-                </div>
-
-                <div class="bg-card border border-subtle rounded-lg p-4 hover:border-accent/50 transition-colors">
-                    <div class="text-2xl mb-2">🇳🇱</div>
-                    <div class="text-sm font-semibold mb-1">Nederlands</div>
-                    <div class="text-xs text-muted">Dutch</div>
+                <div class="w-full md:w-72">
+                    <label for="home-lang-search" class="sr-only">Search all 33 supported languages</label>
+                    <input id="home-lang-search" type="search" placeholder="Search English, native script..." class="w-full px-3.5 py-2 text-sm bg-white border border-[#EFE9D7] rounded-lg text-[#092634] placeholder:text-[#0D4C3C]/60 focus:outline-none focus:border-[#0052FF]">
                 </div>
             </div>
 
-            <div class="text-center mt-8 space-y-3">
-                <p class="text-sm text-zinc-600">+ 21 more canonical languages across Europe and Asia (28 full real-time, 5 preview)</p>
+            <!-- Complete 33-Language Grid (English + Authentic Native Script; compact 3-col on 390px mobile) -->
+            <div class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-2 sm:gap-3">
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Global" data-search="english en global us uk canada australia india live hd"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">English</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">en</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="en">English</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Live HD</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Global" data-search="spanish español espanol es global spain latin america us live hd"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Spanish</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">es</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="es">Español</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Live HD</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Global" data-search="french français francais fr global france canada europe africa live hd"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">French</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">fr</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="fr">Français</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Live HD</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Global" data-search="portuguese português portugues pt global brazil portugal full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Portuguese</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">pt</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="pt">Português</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Asia" data-search="hindi हिन्दी hi asia india south asia live hd"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Hindi</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">hi</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="hi">हिन्दी</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Live HD</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Asia" data-search="punjabi ਪੰਜਾਬੀ pa gurmukhi asia india pakistan canada uk live hd"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Punjabi</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">pa</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="pa">ਪੰਜਾਬੀ</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Live HD</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Asia" data-search="japanese 日本語 ja asia japan full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Japanese</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">ja</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="ja">日本語</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Asia" data-search="chinese mandarin 中文 zh asia china taiwan singapore full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Chinese</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">zh</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="zh">中文</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Asia" data-search="malay bahasa melayu ms asia malaysia singapore brunei full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Malay</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">ms</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="ms">Bahasa Melayu</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Middle East" data-search="arabic العربية ar middle east north africa uae saudi full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Arabic</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">ar</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] text-left"><span lang="ar" dir="rtl" class="inline-block">العربية</span></div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="german deutsch de europe germany austria switzerland live hd"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">German</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">de</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="de">Deutsch</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Live HD</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="italian italiano it europe italy switzerland full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Italian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">it</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="it">Italiano</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="polish polski pl europe poland full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Polish</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">pl</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="pl">Polski</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="czech čeština cestina cs europe czechia full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Czech</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">cs</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="cs">Čeština</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="romanian română romana ro europe romania moldova full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Romanian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">ro</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="ro">Română</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="hungarian magyar hu europe hungary full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Hungarian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">hu</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="hu">Magyar</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="slovak slovenčina slovencina sk europe slovakia full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Slovak</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">sk</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="sk">Slovenčina</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="croatian hrvatski hr europe croatia full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Croatian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">hr</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="hr">Hrvatski</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="ukrainian українська uk europe ukraine full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Ukrainian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">uk</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="uk">Українська</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="bulgarian български bg europe bulgaria full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Bulgarian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">bg</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="bg">Български</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="greek ελληνικά el europe greece cyprus full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Greek</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">el</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="el">Ελληνικά</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="danish dansk da europe denmark full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Danish</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">da</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="da">Dansk</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="dutch nederlands nl europe netherlands belgium full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Dutch</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">nl</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="nl">Nederlands</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="finnish suomi fi europe finland full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Finnish</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">fi</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="fi">Suomi</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="swedish svenska sv europe sweden finland full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Swedish</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">sv</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="sv">Svenska</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="norwegian norsk no europe norway full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Norwegian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">no</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="no">Norsk</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="catalan català catala ca europe spain catalonia andorra full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Catalan</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">ca</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="ca">Català</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="russian русский ru europe asia eurasia russia full real-time"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Russian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">ru</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="ru">Русский</div><div class="text-[9px] sm:text-[10px] text-[#0D4C3C] mt-0.5">Full Real-Time</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="latvian latviešu latviesu lv europe latvia partial"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Latvian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">lv</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="lv">Latviešu</div><div class="text-[9px] sm:text-[10px] text-amber-800 mt-0.5">Partial</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="lithuanian lietuvių lietuviu lt europe lithuania partial"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Lithuanian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">lt</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="lt">Lietuvių</div><div class="text-[9px] sm:text-[10px] text-amber-800 mt-0.5">Partial</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="estonian eesti et europe estonia partial"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Estonian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">et</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="et">Eesti</div><div class="text-[9px] sm:text-[10px] text-amber-800 mt-0.5">Partial</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="serbian српски sr europe serbia balkans partial"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Serbian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">sr</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="sr">Српски</div><div class="text-[9px] sm:text-[10px] text-amber-800 mt-0.5">Partial</div></div>
+                <div class="home-lang-card bg-white border border-[#EFE9D7] rounded-lg p-2.5 sm:p-3.5" data-region="Europe" data-search="slovenian slovenščina slovenscina sl europe slovenia partial"><div class="flex items-center justify-between gap-1 mb-0.5"><span class="text-xs sm:text-sm font-bold text-[#092634] truncate">Slovenian</span><span class="hidden sm:inline text-[10px] font-mono text-[#0D4C3C]">sl</span></div><div class="text-[11px] sm:text-xs font-medium text-[#092634] truncate" lang="sl">Slovenščina</div><div class="text-[9px] sm:text-[10px] text-amber-800 mt-0.5">Partial</div></div>
+            </div>
+
+            <div class="text-center mt-8 space-y-2">
+                <p class="text-sm text-zinc-700">28 full real-time languages (including 6 Live HD) + 5 preview-support languages across Global, Asia, Middle East, and Europe.</p>
                 <a href="/languages" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0052FF] hover:underline">
-                    View all 33 supported languages →
+                    Explore full language capability breakdown →
                 </a>
             </div>
         </div>
@@ -742,7 +775,7 @@
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-bold mb-4 tracking-tight">Production Benchmarks</h2>
-                <p class="text-lg text-muted">Measured system performance</p>
+                <p class="text-base text-muted max-w-2xl mx-auto">GLCalls targets sub-400ms end-to-end voice translation turnaround using streaming speech recognition, low-latency translation, and neural voice synthesis. Actual call latency varies with carrier routing, cellular signal, and geographic distance.</p>
             </div>
 
             <div class="grid md:grid-cols-4 gap-6">
@@ -867,16 +900,16 @@
             <!-- Operational Details Grid -->
             <div class="grid md:grid-cols-3 gap-6 text-left">
                 <div class="bg-white border rounded-lg p-5" style="border-color: #EFE9D7;">
-                    <div class="font-bold text-sm mb-1" style="color: #092634;">Entity & Operations</div>
-                    <p class="text-xs text-zinc-600 leading-relaxed">GLCalls operates the telephony translation engine, providing direct carrier PSTN interconnects and real-time inference.</p>
+                    <div class="font-bold text-sm mb-1" style="color: #092634;">Entity &amp; Operations</div>
+                    <p class="text-xs text-zinc-600 leading-relaxed">Independent live phone-call translation platform operated by Luvent Technologies at glcalls.com, managing direct PSTN carrier interconnects and real-time inference.</p>
                 </div>
                 <div class="bg-white border rounded-lg p-5" style="border-color: #EFE9D7;">
-                    <div class="font-bold text-sm mb-1" style="color: #092634;">Zero Data Retention</div>
-                    <p class="text-xs text-zinc-600 leading-relaxed">Audio streams exist in volatile memory buffers only during translation (&lt; 500ms) and are immediately scrubbed. Zero recording, zero training on voice.</p>
+                    <div class="font-bold text-sm mb-1" style="color: #092634;">Zero Data Retention (ZDR)</div>
+                    <p class="text-xs text-zinc-600 leading-relaxed">Encrypted pass-through (TLS/WSS/SRTP). GLCalls servers perform zero call audio recording, store zero call transcripts, and save zero AI summaries — separate from routing/billing metadata.</p>
                 </div>
                 <div class="bg-white border rounded-lg p-5" style="border-color: #EFE9D7;">
-                    <div class="font-bold text-sm mb-1" style="color: #092634;">Android Beta &amp; Store Review</div>
-                    <p class="text-xs text-zinc-600 leading-relaxed">GLCalls is launching soon on iOS and Android. Our Android v1.0.0-beta APK is available today on GitHub Releases while store listings complete review.</p>
+                    <div class="font-bold text-sm mb-1" style="color: #092634;">App Permissions &amp; Availability</div>
+                    <p class="text-xs text-zinc-600 leading-relaxed">Microphone is used strictly during active GLCalls calls; Contacts access is optional. iOS &amp; Android launching soon — Android v1.0.0-beta APK available on GitHub Releases.</p>
                 </div>
             </div>
         </div>
@@ -887,7 +920,7 @@
         <div class="container mx-auto max-w-4xl">
             <div class="text-center mb-12">
                 <h2 id="faq-heading" class="text-3xl md:text-4xl font-bold tracking-tight mb-3" style="color: #092634;">Frequently Asked Questions</h2>
-                <p class="text-base" style="color: #0D4C3C;">Clear answers on how GLCalls works, language support, privacy, and platform availability.</p>
+                <p class="text-base max-w-2xl mx-auto" style="color: #0D4C3C;">Direct answers on how GLCalls dials regular phone numbers, all 33 supported languages, beta access and trial pricing, Zero Data Retention privacy, app permissions, and brand identity.</p>
             </div>
 
             <div class="space-y-4">
@@ -897,19 +930,27 @@
                 </article>
                 <article class="bg-white border border-[#EFE9D7] rounded-xl p-6">
                     <h3 class="text-base font-bold mb-2" style="color: #092634;">Does the person I call need to install an app or have internet?</h3>
-                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">No. The person receiving your call answers an ordinary cellular or landline phone call over standard carrier networks. They do not need the GLCalls app, an account, or an internet connection.</p>
+                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">No. Callers dial normal local or international mobile and landline phone numbers directly from the GLCalls mobile dialer; the person answering receives a standard phone call over carrier networks and needs no app installation, account, or internet connection.</p>
                 </article>
                 <article class="bg-white border border-[#EFE9D7] rounded-xl p-6">
                     <h3 class="text-base font-bold mb-2" style="color: #092634;">How many languages does GLCalls support?</h3>
-                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">GLCalls supports 33 canonical languages across Live HD, full real-time, and preview tiers — including English, Hindi, Punjabi, Spanish, French, German, Italian, Portuguese, Dutch, Polish, Ukrainian, Russian, Greek, Arabic, Japanese, Chinese, and Malay.</p>
+                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">GLCalls supports 33 canonical languages globally: 28 FULL_REALTIME languages (including 6 Live HD) with full live two-way voice-to-voice translation, and 5 PARTIAL languages where speech recognition and text translation are active while real-time voice synthesis remains partial. English and native scripts: English (English), Spanish (Español), French (Français), Portuguese (Português), Hindi (हिन्दी), Punjabi (ਪੰਜਾਬੀ), Japanese (日本語), Chinese (中文), Malay (Bahasa Melayu), Arabic (العربية), German (Deutsch), Italian (Italiano), Polish (Polski), Czech (Čeština), Romanian (Română), Hungarian (Magyar), Slovak (Slovenčina), Croatian (Hrvatski), Ukrainian (Українська), Bulgarian (Български), Greek (Ελληνικά), Danish (Dansk), Dutch (Nederlands), Finnish (Suomi), Swedish (Svenska), Norwegian (Norsk), Catalan (Català), Russian (Русский), Latvian (Latviešu), Lithuanian (Lietuvių), Estonian (Eesti), Serbian (Српски), and Slovenian (Slovenščina).</p>
                 </article>
                 <article class="bg-white border border-[#EFE9D7] rounded-xl p-6">
-                    <h3 class="text-base font-bold mb-2" style="color: #092634;">When will GLCalls be available on iOS and Android?</h3>
-                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">GLCalls is launching soon on iOS and Android, with both App Store and Google Play store submissions in review. You can install the public Android v1.0.0-beta APK directly from GitHub Releases today.</p>
+                    <h3 class="text-base font-bold mb-2" style="color: #092634;">When will GLCalls be available on iOS and Android, and how does pricing work?</h3>
+                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">GLCalls is launching soon on iOS and Android, with App Store and Google Play listings pending review. You can try the public Android v1.0.0-beta APK from GitHub Releases today with a free beta trial test call; general availability will use usage-based calling credits published at launch.</p>
                 </article>
                 <article class="bg-white border border-[#EFE9D7] rounded-xl p-6">
-                    <h3 class="text-base font-bold mb-2" style="color: #092634;">Does GLCalls record my phone calls or store voice audio?</h3>
-                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">No. Live audio streams exist ephemerally in volatile memory only during translation and are discarded immediately afterward. GLCalls does not record calls or retain voice audio to disk.</p>
+                    <h3 class="text-base font-bold mb-2" style="color: #092634;">Does GLCalls record my phone calls or store voice audio, transcripts, or summaries?</h3>
+                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">No. GLCalls servers perform zero call audio recording, store zero call transcripts, and generate or save zero AI call summaries. Live audio passes through encrypted transport (TLS, WSS, and SRTP where supported by upstream carriers) solely for active translation, separate from standard operational call metadata (masked phone numbers, timestamps, duration, and account/billing logs) needed for routing, fraud prevention, and billing.</p>
+                </article>
+                <article class="bg-white border border-[#EFE9D7] rounded-xl p-6">
+                    <h3 class="text-base font-bold mb-2" style="color: #092634;">What permissions does the GLCalls mobile app request?</h3>
+                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">GLCalls requests Microphone access strictly to capture speech during active translated calls placed in the app, and optional Contacts access only to help dial saved numbers. GLCalls never records or taps standard cellular/SIM calls in the background.</p>
+                </article>
+                <article class="bg-white border border-[#EFE9D7] rounded-xl p-6">
+                    <h3 class="text-base font-bold mb-2" style="color: #092634;">Is GLCalls affiliated with Gcalls (Vietnam) or Omnibox?</h3>
+                    <p class="text-sm leading-relaxed" style="color: #0D4C3C;">No. GLCalls (glcalls.com) is an independent live phone-call translation platform and is not affiliated with Gcalls (Vietnam) or Omnibox.</p>
                 </article>
             </div>
         </div>
@@ -919,8 +960,8 @@
     <section id="contact" class="py-20 px-6 border-t bg-white" style="border-color: #EFE9D7;">
         <div class="container mx-auto max-w-3xl text-center">
             <h2 class="text-4xl font-bold mb-4" style="color: #092634;">Try GLCalls Android Beta</h2>
-            <p class="text-base mb-8 max-w-xl mx-auto" style="color: #0D4C3C;">
-                iOS &amp; Android launching soon. Download the public Android Beta APK, verify quickly with 6-digit email OTP sign-in, dial any mobile or landline number, and experience live two-way voice translation.
+            <p class="text-base mb-8 max-w-2xl mx-auto" style="color: #0D4C3C;">
+                GLCalls is currently in open beta: download the Android v1.0.0-beta APK today (no store account needed), sign in with 6-digit email OTP, and test live two-way voice translation using a free beta trial. iOS App Store and Google Play releases with usage-based calling credits are launching soon.
             </p>
 
             <div class="flex flex-col sm:flex-row gap-4 justify-center mb-10">
@@ -996,9 +1037,9 @@
                 </div>
             </div>
 
-            <div class="border-t pt-6 flex flex-col md:flex-row justify-between items-center text-xs" style="border-color: #EFE9D7; color: #0D4C3C;">
-                <p>© 2026 GLCalls by Luvent Technologies. All rights reserved.</p>
-                <p class="mt-4 md:mt-0">Real-time voice translation over standard PSTN phone networks</p>
+            <div class="border-t pt-6 flex flex-col md:flex-row justify-between items-center text-xs gap-2" style="border-color: #EFE9D7; color: #0D4C3C;">
+                <p>© 2026 GLCalls (glcalls.com) — Independent Real-Time Phone Call Translation Platform.</p>
+                <p class="text-center md:text-right">Real-time voice translation over standard PSTN phone networks</p>
             </div>
         </div>
     </footer>
@@ -1045,8 +1086,48 @@
                     this.setupMenu();
                     this.setupHeroToggle();
                     this.setupShowcase();
+                    this.setupLanguageFilter();
                     this.setupDemoModal();
                     this.setupCleanup();
+                },
+
+                setupLanguageFilter() {
+                    const searchInput = document.getElementById('home-lang-search');
+                    const filterBtns = Array.from(document.querySelectorAll('.home-lang-filter'));
+                    const cards = Array.from(document.querySelectorAll('.home-lang-card'));
+                    if (!cards.length) return;
+                    let activeRegion = 'all';
+
+                    const applyFilters = () => {
+                        const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+                        cards.forEach((card) => {
+                            const region = card.getAttribute('data-region') || '';
+                            const haystack = (card.getAttribute('data-search') || '') + ' ' + card.textContent.toLowerCase();
+                            const matchesRegion = activeRegion === 'all' || region === activeRegion;
+                            const matchesQuery = !q || haystack.includes(q);
+                            card.classList.toggle('hidden', !(matchesRegion && matchesQuery));
+                        });
+                    };
+
+                    filterBtns.forEach((btn) => {
+                        btn.addEventListener('click', () => {
+                            activeRegion = btn.getAttribute('data-home-region') || 'all';
+                            filterBtns.forEach((b) => {
+                                const isSelected = b === btn;
+                                b.classList.toggle('bg-[#092634]', isSelected);
+                                b.classList.toggle('text-white', isSelected);
+                                b.classList.toggle('border-[#092634]', isSelected);
+                                b.classList.toggle('bg-white', !isSelected);
+                                b.classList.toggle('text-[#0D4C3C]', !isSelected);
+                                b.classList.toggle('border-[#EFE9D7]', !isSelected);
+                            });
+                            applyFilters();
+                        });
+                    });
+
+                    if (searchInput) {
+                        searchInput.addEventListener('input', applyFilters);
+                    }
                 },
 
                 setupMenu() {
