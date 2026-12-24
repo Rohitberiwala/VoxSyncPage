@@ -63,7 +63,7 @@
         <div class="container mx-auto max-w-4xl">
             <div class="mb-12">
                 <h1 class="text-4xl font-bold mb-4">Privacy Policy</h1>
-                <p class="text-sm text-muted">Last updated: December 21, 2026</p>
+                <p class="text-sm text-muted">Last updated: December 24, 2026</p>
             </div>
 
             <div class="space-y-8 text-sm leading-relaxed">
@@ -114,6 +114,17 @@
 
                     <h3 class="text-lg font-semibold mb-3">3.3 Phone Numbers &amp; Routing Metadata</h3>
                     <p class="mb-4 text-muted">Destination and caller phone numbers are processed in real time to establish and route calls through upstream telephony carriers and to enforce anti-fraud limits. Where call history telemetry is stored on GLCalls servers for operational and billing purposes, phone numbers are masked rather than stored alongside raw audio, transcripts, or AI call summaries.</p>
+
+                    <h3 class="text-lg font-semibold mb-3">3.4 Outgoing Caller ID Verification &amp; Storage</h3>
+                    <p class="mb-4 text-muted">Outgoing translated calls use a shared GLCalls number by default. If you optionally choose to verify a personal Caller ID number (separate from app login), our telephony carrier partner (Twilio) places a one-time automated voice verification call so you can confirm ownership with a 6-digit code. Neither the GLCalls app nor the GLCalls database permanently stores your plaintext personal phone number or the 6-digit verification code — only a masked display value and a keyed one-way cryptographic fingerprint (HMAC-SHA256). Removing a verified number in Settings or deleting your account immediately disables personal Caller ID mode (falling back to a GLCalls number) and deletes or queues deletion of the verification record with our telephony partner.</p>
+
+                    <h3 class="text-lg font-semibold mb-3">3.5 Free Trial Eligibility, Device Integrity &amp; Anti-Abuse</h3>
+                    <p class="mb-4">To keep calling fair and prevent repeat free-trial abuse, GLCalls processes limited anti-abuse signals during signup and free-trial provisioning:</p>
+                    <ul class="list-disc pl-6 space-y-2 mb-4 text-muted">
+                        <li><strong>Email normalization &amp; disposable-domain blocking:</strong> Gmail/Googlemail dot and <code>+tag</code> alias normalization and blocking of temporary/disposable email domains.</li>
+                        <li><strong>Short-term IP velocity cap:</strong> A temporary 24-hour IP-hash soft limit applied to free-trial credits only. It never permanently bans your network and never blocks sign-in or paid calling minutes.</li>
+                        <li><strong>Platform device integrity signals:</strong> On supported mobile devices, we may process <strong>Apple DeviceCheck</strong> signals on iOS and <strong>Google Play Integrity paired with a hashed Android device ID</strong> on Android. These integrity signals are used <strong>strictly for fraud prevention, security, and free-trial eligibility — NEVER for advertising, profiling, or cross-app tracking</strong>.</li>
+                    </ul>
                 </section>
 
                 <section>
@@ -138,8 +149,9 @@
                     </ul>
                     <p class="text-muted">To exercise these rights, contact us at rohit@glcalls.com</p>
 
-                    <h3 class="text-lg font-semibold mb-3">4.3 Data Retention</h3>
+                    <h3 class="text-lg font-semibold mb-3">4.3 Data Retention &amp; Post-Deletion Hash Retention</h3>
                     <p class="mb-4 text-muted">Standard operational call metadata (masked phone numbers, timestamps, call duration, language pairs, and account/billing logs) is retained only as needed for telephony routing, fraud prevention, billing, security, and legal obligations. On GLCalls servers, call audio recordings, call transcripts, and AI call summaries are never retained because they are never stored.</p>
+                    <p class="mb-4 text-muted">When you delete your account, GLCalls removes or anonymizes your personal profile data (such as email address, masked phone/email display, username, active sessions, push tokens, and verified Caller ID records), while retaining only <strong>irreversible one-way cryptographic hashes</strong> (non-personal anti-abuse records such as canonical email, device, and short-term IP hashes) solely to prevent repeated free-trial abuse and telecom fraud.</p>
                 </section>
 
                 <section>
